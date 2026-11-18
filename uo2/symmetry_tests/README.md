@@ -9,8 +9,6 @@ Eight prepared INCAR files compare ISYM = 0 and ISYM = 1 for AFM, FiM, FM, and N
 | INCAR_FM | 2 | 2, 2, 2, 2 |
 | INCAR_NM | 1 | N/A |
 
-The suffix ISYM_0 or ISYM_1 identifies the symmetry setting. The magnetic labels identify the input initialization, not a verified final electronic state.
-
 **KPOINTS**
 
 Automatic mesh 
