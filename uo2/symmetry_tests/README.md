@@ -1,4 +1,4 @@
-# Effect of crystallographic symmetry on UO₂ electronic states
+# Effect of crystallographic symmetry on UO₂
 
 Eight prepared INCAR files compare ISYM = 0 and ISYM = 1 for AFM, FiM, FM, and NM initializations in a 12-atom UO₂ cell (4 U and 8 O).
 
