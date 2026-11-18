@@ -2,7 +2,7 @@
 
 DFT+U calculations of uranium oxides can converge to different electronic states depending on the initial orbital occupations and magnetic configuration. This study combines systematic occupation-matrix searches with machine-learning-guided sampling to explore low-energy solutions. Structural relaxation and analyses of orbital occupations, local magnetic moments, charge densities, and electronic spectra characterize the resulting states and their uranium-site differentiation.
 
-arxiv preprint: coming_soon
+arxiv preprint: coming_soon :)
 
 This repository contains the calculation inputs, initial and optimized structures, search results, and analysis codes supporting the study. Files are organized by oxide, with documentation describing the calculation settings and datasets.
 
