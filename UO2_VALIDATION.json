@@ -28,6 +28,31 @@
       "source_record (historical AFM table)"
     ],
     "removed_section": "Occupation-distance figure (in SI)",
-    "underlying_data_changed": false
+    "underlying_data_changed": false,
+    "additional_removed_columns": {
+      "U3O8 cells 37 and 38": [
+        "final_localization_spin_pattern"
+      ],
+      "U2O5_complete_search_54_states.csv": [
+        "source_available_in_uploaded_archive",
+        "source_path",
+        "provenance_note"
+      ],
+      "U2O5_experimental_UO_bonds.csv": [
+        "note"
+      ],
+      "U2O5_experimental_coordination_bvs.csv": [
+        "note"
+      ],
+      "U2O5_frozen_basins_48.csv": [
+        "source_path",
+        "source_available_in_uploaded_archive"
+      ],
+      "U2O5_low_energy_fixed_geometry_14.csv": [
+        "source_path",
+        "source_available_in_uploaded_archive"
+      ]
+    },
+    "descriptions": "Shortened throughout; manuscript title at start"
   }
 }
