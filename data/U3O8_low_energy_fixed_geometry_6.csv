@@ -1,0 +1,7 @@
+state_id,initial_class,localization_spin_pattern,magnetic_configuration,released_energy_eV_cell,delta_E_meV_cell,delta_E_meV_fu,f0_sites,f1_sites,selected_high_accuracy
+class08,class08,--0+0+,compensated AFM-like,-197.67933,0,0,U3;U5,U1;U2;U4;U6,TRUE
+class30,class30,0,compensated AFM-like,-197.678087,1.243,0.6215,U4;U6,U1;U2;U3;U5,TRUE
+class27,class27,0,ferrimagnetic-like,-197.6762916,3.03842,1.51921,U4;U6,U1;U2;U3;U5,TRUE
+class05,class05,--0+0-,ferrimagnetic-like,-197.6762336,3.09646,1.54823,U3;U5,U1;U2;U4;U6,TRUE
+class34,class34,-+0+0-,compensated AFM-like,-197.6745438,4.78622,2.39311,U3;U5,U1;U2;U4;U6,TRUE
+class02,class02,0,FM-like,-197.6730907,6.23934,3.11967,U4;U6,U1;U2;U3;U5,TRUE

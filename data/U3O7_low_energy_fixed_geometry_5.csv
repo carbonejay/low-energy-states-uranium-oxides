@@ -1,0 +1,6 @@
+state_id,source_search,localization_spin_pattern,magnetic_configuration,released_energy_eV_cell,delta_E_meV_cell,delta_E_meV_fu,selected_high_accuracy
+FM,magnetic search,0+++++++,FM-like,-1789.106488,0,0,TRUE
+AF_U7,magnetic search,0+++++-+,ferrimagnetic-like,-1789.09062,15.868449999970835,0.7934224999985418,TRUE
+U6_nd09,non-diagonal search,0+++++++,FM-like,-1789.081517,24.970709999934115,1.2485354999967058,TRUE
+U7_nd09,non-diagonal search,0+++++++,FM-like,-1789.08055,25.937780000049315,1.2968890000024658,TRUE
+AF_U5,magnetic search,0+++-+++,ferrimagnetic-like,-1789.066767,39.72115,1.986057500005245,TRUE

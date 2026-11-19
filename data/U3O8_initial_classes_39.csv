@@ -1,0 +1,40 @@
+class_id,canonical_pattern,f0_sites,f1_sites,initial_magnetic_configuration,symmetry_orbit_size,n_raw_patterns
+class01,----00,U5;U6,U1;U2;U3;U4,FM-like,4,4
+class02,---0-0,U4;U6,U1;U2;U3;U5,FM-like,4,4
+class03,---00-,U4;U5,U1;U2;U3;U6,FM-like,4,4
+class04,---00+,U4;U5,U1;U2;U3;U6,ferrimagnetic-like,8,8
+class05,---0+0,U4;U6,U1;U2;U3;U5,ferrimagnetic-like,8,8
+class06,---+00,U5;U6,U1;U2;U3;U4,ferrimagnetic-like,8,8
+class07,--00++,U3;U4,U1;U2;U5;U6,compensated AFM-like,4,4
+class08,--0+0+,U3;U5,U1;U2;U4;U6,compensated AFM-like,4,4
+class09,--0++0,U3;U6,U1;U2;U4;U5,compensated AFM-like,4,4
+class10,-0---0,U2;U6,U1;U3;U4;U5,FM-like,8,8
+class11,-0--0+,U2;U5,U1;U3;U4;U6,ferrimagnetic-like,8,8
+class12,-0-0--,U2;U4,U1;U3;U5;U6,FM-like,8,8
+class13,-0-0-+,U2;U4,U1;U3;U5;U6,ferrimagnetic-like,8,8
+class14,-0-0+-,U2;U4,U1;U3;U5;U6,ferrimagnetic-like,8,8
+class15,-0-0++,U2;U4,U1;U3;U5;U6,compensated AFM-like,8,8
+class16,-0-+-0,U2;U6,U1;U3;U4;U5,ferrimagnetic-like,8,8
+class17,-0-+0-,U2;U5,U1;U3;U4;U6,ferrimagnetic-like,8,8
+class18,-0-+0+,U2;U5,U1;U3;U4;U6,compensated AFM-like,8,8
+class19,-0-++0,U2;U6,U1;U3;U4;U5,compensated AFM-like,8,8
+class20,-00+--,U2;U3,U1;U4;U5;U6,ferrimagnetic-like,8,8
+class21,-00+-+,U2;U3,U1;U4;U5;U6,compensated AFM-like,8,8
+class22,-00++-,U2;U3,U1;U4;U5;U6,compensated AFM-like,8,8
+class23,-00+++,U2;U3,U1;U4;U5;U6,ferrimagnetic-like,8,8
+class24,-0++-0,U2;U6,U1;U3;U4;U5,compensated AFM-like,8,8
+class25,-0++0+,U2;U5,U1;U3;U4;U6,ferrimagnetic-like,8,8
+class26,-+--00,U5;U6,U1;U2;U3;U4,ferrimagnetic-like,4,4
+class27,-+-0-0,U4;U6,U1;U2;U3;U5,ferrimagnetic-like,8,8
+class28,-+-00-,U4;U5,U1;U2;U3;U6,ferrimagnetic-like,8,8
+class29,-+-00+,U4;U5,U1;U2;U3;U6,compensated AFM-like,4,4
+class30,-+-0+0,U4;U6,U1;U2;U3;U5,compensated AFM-like,4,4
+class31,-+-+00,U5;U6,U1;U2;U3;U4,compensated AFM-like,8,8
+class32,-+00--,U3;U4,U1;U2;U5;U6,ferrimagnetic-like,4,4
+class33,-+0+-0,U3;U6,U1;U2;U4;U5,compensated AFM-like,4,4
+class34,-+0+0-,U3;U5,U1;U2;U4;U6,compensated AFM-like,4,4
+class35,00----,U1;U2,U3;U4;U5;U6,FM-like,2,2
+class36,00---+,U1;U2,U3;U4;U5;U6,ferrimagnetic-like,8,8
+class37,00--++,U1;U2,U3;U4;U5;U6,compensated AFM-like,2,2
+class38,00-+-+,U1;U2,U3;U4;U5;U6,compensated AFM-like,2,2
+class39,00-++-,U1;U2,U3;U4;U5;U6,compensated AFM-like,2,2

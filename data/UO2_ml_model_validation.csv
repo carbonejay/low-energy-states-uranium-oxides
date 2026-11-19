@@ -1,0 +1,4 @@
+magnetic_configuration,n_training_states,n_symmetry_actions,descriptor_dimension,mean_auc,auc_sd,gate_auc,average_precision,prevalence,brier_score,constant_brier_score,p_fwer,regularization_C,gate_status,low_energy_threshold_eV_cell,low_energy_threshold_meV_fu,classifier
+AFM,71,16,13,0.68944201,0.04991115,0.72222222,0.45237632,0.22535211,0.19640186,0.17456854,0.036963,0.1,PASS,-116.719688710000,10,standardized L2 logistic regression; solver=lbfgs; max_iter=5000
+FM,71,48,10,0.82163779,0.04769008,0.82833667,0.43966486,0.12676056,0.12818728,0.11069232,0.000999,3.0,PASS,-116.703671400000,10,standardized L2 logistic regression; solver=lbfgs; max_iter=5000
+FERRI,71,48,10,0.80649351,0.04804436,0.78928571,0.56488380,0.21126761,0.13850615,0.16663360,0.001998,0.1,PASS,-116.713111790000,10,standardized L2 logistic regression; solver=lbfgs; max_iter=5000

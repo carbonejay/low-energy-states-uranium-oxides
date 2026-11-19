@@ -1,0 +1,5 @@
+U_sublattice,multiplicity,coordination_number,min_UO_A,max_UO_A,mean_UO_A,reported_BVS_table,reported_BVS_text,BVS_parameterization,note
+U1,8,7,1.980,2.455,2.173857,5.6,5.5,"Gagné and Hawthorne U(V)-O, as stated in manuscript","Manuscript prose reports 5.5, whereas Table 2 reports 5.6; both are retained here without reconciliation."
+U2,8,5,1.915,2.239,2.036200,4.9,4.9,"Gagné and Hawthorne U(V)-O, as stated in manuscript",The 3.322 Å U2–O10a contact is excluded from the reported BVS; manuscript states inclusion gives BVS 5.0.
+U3,8,6,1.965,2.244,2.095667,5.3,5.3,"Gagné and Hawthorne U(V)-O, as stated in manuscript",
+U4,8,6,2.054,2.637,2.366500,3.9,3.9,"Gagné and Hawthorne U(V)-O, as stated in manuscript",

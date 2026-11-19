@@ -1,0 +1,8 @@
+U_site,initial_character,winner_seed_id,winner_seed_index,selected_occupied_basis_functions,released_energy_eV_cell
+U3,f1-like,seed_04_f13,4,f13,-1788.900733
+U4,f1-like,seed_06_f15,6,f15,-1788.900748
+U5,f1-like,seed_07_f16,7,f16,-1788.900744
+U7,f1-like,seed_04_f13,4,f13,-1788.900731
+U2,f2-like,seed_13_f12_f14,13,f12;f14,-1788.900728
+U6,f2-like,seed_15_f12_f16,15,f12;f16,-1788.900572
+U8,f2-like,seed_15_f12_f16,15,f12;f16,-1789.107111

@@ -1,0 +1,15 @@
+rank,basin_id,representative_seed_id,representative_magnetic_class,magnetic_configuration,representative_initial_ml,released_energy_eV_cell,delta_E_meV_cell,delta_E_meV_fu,basin_size,member_seed_ids,source_path,source_available_in_uploaded_archive
+1,B001,fm/ml+2,fm,FM,2,-981.7182518900,0.00000000,0.00000000,2,fm/ml+2;fm/ml+1,released_states/fm/ml+2/02_released/OUTCAR,TRUE
+2,B002,afm2/ml+3,afm2,AFM,3,-981.7113563600,6.89553000,0.43097062,2,afm2/ml+3;afm2/ml+1,released_states/afm2/ml+3/02_released/OUTCAR,TRUE
+3,B003,ferri3/ml+2,ferri3,Ferrimagnetic,2,-981.7081280200,10.12387000,0.63274188,2,ferri3/ml+2;ferri3/ml+1,released_states/ferri3/ml+2/02_released/OUTCAR,TRUE
+4,B004,ferri4/ml+0,ferri4,Ferrimagnetic,0,-981.7013980300,16.85386000,1.05336625,1,ferri4/ml+0,released_states/ferri4/ml+0/02_released/OUTCAR,TRUE
+5,B005,ferri4/ml+3,ferri4,Ferrimagnetic,3,-981.7012650700,16.98682000,1.06167625,1,ferri4/ml+3,released_states/ferri4/ml+3/02_released/OUTCAR,TRUE
+6,B006,ferri1/ml+2,ferri1,Ferrimagnetic,2,-981.6997161200,18.53577000,1.15848562,1,ferri1/ml+2,released_states/ferri1/ml+2/02_released/OUTCAR,TRUE
+7,B007,ferri1/ml+3,ferri1,Ferrimagnetic,3,-981.6995787500,18.67314000,1.16707125,2,ferri1/ml+3;ferri1/ml+0,released_states/ferri1/ml+3/02_released/OUTCAR,TRUE
+8,B008,fm/ml+0,fm,FM,0,-981.6959898100,22.26208000,1.39138000,1,fm/ml+0,released_states/fm/ml+0/02_released/OUTCAR,TRUE
+9,B009,afm2/ml+2,afm2,AFM,2,-981.6900690500,28.18284000,1.76142750,1,afm2/ml+2,released_states/afm2/ml+2/02_released/OUTCAR,TRUE
+10,B010,ferri4/ml+2,ferri4,Ferrimagnetic,2,-981.6803388900,37.91300000,2.36956250,1,ferri4/ml+2,released_states/ferri4/ml+2/02_released/OUTCAR,TRUE
+11,B011,afm3/ml+0,afm3,AFM,0,-981.6762375100,42.01438000,2.62589875,1,afm3/ml+0,released_states/afm3/ml+0/02_released/OUTCAR,TRUE
+12,B012,afm3/ml+3,afm3,AFM,3,-981.6758070200,42.44487000,2.65280438,1,afm3/ml+3,released_states/afm3/ml+3/02_released/OUTCAR,TRUE
+13,B013,ferri2/ml+1,ferri2,Ferrimagnetic,1,-981.6727272600,45.52463000,2.84528938,1,ferri2/ml+1,released_states/ferri2/ml+1/02_released/OUTCAR,TRUE
+14,B014,ferri2/ml+2,ferri2,Ferrimagnetic,2,-981.6721621800,46.08971000,2.88060687,3,ferri2/ml+2;ferri2/ml+3;ferri2/ml+0,released_states/ferri2/ml+2/02_released/OUTCAR,TRUE

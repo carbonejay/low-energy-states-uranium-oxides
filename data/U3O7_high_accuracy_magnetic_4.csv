@@ -1,0 +1,5 @@
+state_id,spin_pattern,magnetic_configuration,released_energy_eV_cell,delta_E_meV_cell,delta_E_meV_fu,calculation_stage,normal_termination,ediff_converged
+FM,0+++++++,FM-like,-1789.106488,0,0,phase6_k443_fix,FALSE,TRUE
+AF_U7,0+++++-+,ferrimagnetic-like,-1789.09062,15.868449999970835,0.7934224999985418,phase6_k443_fix,FALSE,TRUE
+AF_U5,0+++-+++,ferrimagnetic-like,-1789.066767,39.72115,1.986057500005245,phase6_k443_fix,FALSE,TRUE
+AF_U4_U5_U7_U2_U6_U8,0-+-----,ferrimagnetic-like,-1789.065173,41.31482999991931,2.0657414999959656,phase6_k443_fix,FALSE,TRUE

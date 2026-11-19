@@ -1,0 +1,9 @@
+magnetic_class,magnetic_configuration,spin_pattern_U1_U4,U1_spin,U2_spin,U3_spin,U4_spin
+afm1,AFM,"+,+,-,-",+,+,-,-
+afm2,AFM,"+,-,+,-",+,-,+,-
+afm3,AFM,"+,-,-,+",+,-,-,+
+ferri1,Ferrimagnetic,"-,+,+,+",-,+,+,+
+ferri2,Ferrimagnetic,"+,+,+,-",+,+,+,-
+ferri3,Ferrimagnetic,"+,+,-,+",+,+,-,+
+ferri4,Ferrimagnetic,"+,-,+,+",+,-,+,+
+fm,FM,"+,+,+,+",+,+,+,+
