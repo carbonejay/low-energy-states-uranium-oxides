@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "states": 213,
+  "groups": 197,
+  "pair_distances": 7455,
+  "nearest_neighbor_records": 213,
+  "sensitivity_records": 108,
+  "reconstructed_symmetry_max_abs_error": 1.0977438438459248e-15,
+  "energy_threshold_eV_cell": 0.0001,
+  "matrix_RMS_threshold": 0.001,
+  "verified_date": "2026-11-19",
+  "notebook_executed_code_cells": 64,
+  "notebook_errors": 0,
+  "classification_code_sha256": "1bb676979f76f1b02e1badcc10b4358a239c825f638bdb201228b132727366b7",
+  "matrix_csv_rows": 1704,
+  "full_symmetry_operation_rows": 304,
+  "comparison_scope": "All 7455 distances, 213 nearest-neighbor records, 108 threshold rows, 213 memberships, all matrix CSV values, and reconstructed symmetry operators."
+}

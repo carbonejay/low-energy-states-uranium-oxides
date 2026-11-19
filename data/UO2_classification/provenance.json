@@ -1,0 +1,236 @@
+{
+  "created": "2026-11-19",
+  "source_archive": "UO2 occupation-matrix distance data.zip",
+  "source_archive_sha256": "2aa8dfce2b8da92c97382fbd73bd33c5b9b791d20e77dca1237a9ef92b8e81b8",
+  "classification_source_script_sha256": "2bb4d8218f2266e567ca9866981af4f2516fcac1ad84935a9f8bcfb6011220cd",
+  "matrix_axis_order": [
+    "state",
+    "U site in POSCAR order",
+    "spin up then down",
+    "real f row",
+    "real f column"
+  ],
+  "basis_order": [
+    "f10",
+    "f11",
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "f16"
+  ],
+  "printed_matrix_decimal_places": 4,
+  "matrix_normalization": "No rescaling, trace normalization, rounding changes, or spin-channel symmetrization. CSV preserves the archived 4-decimal OUTCAR matrix entries.",
+  "energy_quantity": "VASP electronic free energy TOTEN in eV per U4O8 cell (four UO2 formula units)",
+  "classification": {
+    "energy_tolerance_eV_cell": 0.0001,
+    "matrix_RMS_tolerance": 0.001,
+    "normalization_entries": 392,
+    "rule": "Connected components using both tolerances",
+    "scope": "within each magnetic initialization only"
+  },
+  "source_limit": "This export uses archived final occupation matrices and energy tables. Raw OUTCARs were not newly extracted in this step. source_sha256.csv retains the earlier extraction source hashes.",
+  "uploaded_snapshot_commit": "2b1de1ba7b1589302d220fe5ed6e84a9eae99e4c",
+  "additional_notebook_tables": {
+    "U2O5_charge_order_classes_8.csv": {
+      "sha256": "f3ef51dcaf7576a373b0df0b76bc195983f1ab00f4fa49ef73fdc5bf671a891b",
+      "source": "data/U2O5_charge_order_classes_8.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_complete_search_54_states.csv": {
+      "sha256": "b33d8b32dcaee7321f3576e109604c4fe0b99fc55cda85a1f549d3c4d66e4916",
+      "source": "data/U2O5_complete_search_54_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_diagonal_seeds_7.csv": {
+      "sha256": "7e2e451b12a75d1b7030205079d7a5c47b56375b70c013c9fba8e0304f72f00c",
+      "source": "data/U2O5_diagonal_seeds_7.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_experimental_UO_bonds.csv": {
+      "sha256": "6b2b5a433af3d3e8bda30f26638359d31e983118f72c19fae61bda133e03baef",
+      "source": "data/U2O5_experimental_UO_bonds.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_experimental_coordination_bvs.csv": {
+      "sha256": "fd86d4e13fdbad93e6cdbbc6c3dea18e3bcfc2b34b732835611598e1aed16d7b",
+      "source": "data/U2O5_experimental_coordination_bvs.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_frozen_basins_48.csv": {
+      "sha256": "b1f3d948c93a4d20ab1931ca727631c907036cdbf35fad41c17289afbfcdbe98",
+      "source": "data/U2O5_frozen_basins_48.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_initial_magnetic_classes_8.csv": {
+      "sha256": "7ee2a92db8f4515627107aa8a62ce613e8b62b22e44960e86eea53d61ab4b211",
+      "source": "data/U2O5_initial_magnetic_classes_8.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_low19_site_metrics.csv": {
+      "sha256": "8fa5ec35dcf9cb3f31a017bf3c1bea840b13ee42f605cbb45ad2bf9f9ec96646",
+      "source": "data/U2O5_low19_site_metrics.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U2O5_low_energy_fixed_geometry_14.csv": {
+      "sha256": "55516f06405e0028dd35c22ea8cdeb6b5ef26cd5c87ca7e754de222c86fe116f",
+      "source": "data/U2O5_low_energy_fixed_geometry_14.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_coupled_nondiagonal_pairs_9.csv": {
+      "sha256": "e2786f99d141907b4a900cb2c76548381a923906263c9c182b7ad191bbbed675",
+      "source": "data/U3O7_coupled_nondiagonal_pairs_9.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_diagonal_f1_seeds_7.csv": {
+      "sha256": "b75a93b38b119dc1430aac5d262c8ec8fbcac7ffc3b653493d4100fff8984def",
+      "source": "data/U3O7_diagonal_f1_seeds_7.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_diagonal_f2_seeds_21.csv": {
+      "sha256": "2ac3394a70106f57a5be99ef79a6d84241653eb589e5d4a7213df1c35d271d5f",
+      "source": "data/U3O7_diagonal_f2_seeds_21.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_frozen_basins_19.csv": {
+      "sha256": "0816db7fa5f5f573fa237b4c97761a28ea99a46cab2be707c6fc51b55bf1c117",
+      "source": "data/U3O7_frozen_basins_19.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_high_accuracy_magnetic_4.csv": {
+      "sha256": "b888068a1c0fcbb2249e417363e5c8c31bb00d8669ffc0355c60214173ccd21d",
+      "source": "data/U3O7_high_accuracy_magnetic_4.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_initial_localization_8_sites.csv": {
+      "sha256": "85a73010d1e77ef410887130af6af477b2de0fb532378847a31b50ed568c6dd7",
+      "source": "data/U3O7_initial_localization_8_sites.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_initial_magnetic_classes_64.csv": {
+      "sha256": "f647e6e7b79822192e680cef477be7befd4d4ba7092203cd743ff44929ed3258",
+      "source": "data/U3O7_initial_magnetic_classes_64.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_initial_search_91_states.csv": {
+      "sha256": "a4f375f4297e08f69437655a9a4b252f93e905ad7a499212cd901ad369fa1a87",
+      "source": "data/U3O7_initial_search_91_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_low_energy_fixed_geometry_5.csv": {
+      "sha256": "c1c9bc7307d3f9ce25e9b210dcb9697618f99cf9a106709762e0214f46a47d64",
+      "source": "data/U3O7_low_energy_fixed_geometry_5.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_magnetic_search_64_states.csv": {
+      "sha256": "4139e91f40f1576479b5eaeb888b7e45d65de437003350ab8ba909c44e057852",
+      "source": "data/U3O7_magnetic_search_64_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_nondiagonal_projectors_70.csv": {
+      "sha256": "bc6a8626eacfefd9844a135d2acd6bc7d9b2fcc856f50fa6d5adf0812afa60d9",
+      "source": "data/U3O7_nondiagonal_projectors_70.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_nondiagonal_search_70_states.csv": {
+      "sha256": "90174e561f0cdd8e7e317e7aa23f526941f3ad356a888f2e394ba666c1b99b98",
+      "source": "data/U3O7_nondiagonal_search_70_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O7_selected_site_occupations_7.csv": {
+      "sha256": "8ded3eb1831dc2e1774124069e3b3282cfa876a695e2ab75fcbd6b4379d8ca7f",
+      "source": "data/U3O7_selected_site_occupations_7.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_complete_search_39_states.csv": {
+      "sha256": "93d3f7c6804175535dbc2f3b55bea3020d235f8bab3db475068392521b7e03a3",
+      "source": "data/U3O8_complete_search_39_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_diagonal_seeds_7.csv": {
+      "sha256": "745c14402260b7e5615643003fae47b546684561ebedcf7b8e416896c63e2d5c",
+      "source": "data/U3O8_diagonal_seeds_7.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_frozen_basins_18.csv": {
+      "sha256": "4b3cbca858141bd6396fa0ab934b01812230ae881408065a86d7280aa8e4cac8",
+      "source": "data/U3O8_frozen_basins_18.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_initial_classes_39.csv": {
+      "sha256": "c72b9fbedbe86dca50e1790a73f52ff254e19a30c603ddc9f333700b12443b5d",
+      "source": "data/U3O8_initial_classes_39.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_initial_localization_6_sites.csv": {
+      "sha256": "e7216a9618881990bc47ede73c3c3e5bbfde34f5ca1462802f66a26d8da11ec6",
+      "source": "data/U3O8_initial_localization_6_sites.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_initial_search_35_states.csv": {
+      "sha256": "34636c373da8bbf99721fca2db1c3399863a7b63154fc374d7e233d69daf3c4b",
+      "source": "data/U3O8_initial_search_35_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_low6_site_metrics.csv": {
+      "sha256": "de89399ad8f4fad9c589f1bcf44de914ef0f2d9469665eb114d85453bf99c684",
+      "source": "data/U3O8_low6_site_metrics.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_low_energy_fixed_geometry_6.csv": {
+      "sha256": "a826242e53fe6ec704b8ee57178a0e0f4dba56e020e2d7607ec1799a50cb6f6d",
+      "source": "data/U3O8_low_energy_fixed_geometry_6.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_nondiagonal_projectors_24.csv": {
+      "sha256": "87410149c4a1b824a2814a06a9c9a5ed030abf4a2e37cca9b82cc3399c0592ec",
+      "source": "data/U3O8_nondiagonal_projectors_24.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "U3O8_nondiagonal_search_24_states.csv": {
+      "sha256": "9b761f9cacfe2c0e3ab9eda8906a335e86f5f6bf44ddd8aa7779b0049bb9d106",
+      "source": "data/U3O8_nondiagonal_search_24_states.csv",
+      "review_status": "Copied from supplied notebook data; scientific claims not audited in this step"
+    },
+    "UO2_diagonal_seeds_21.csv": {
+      "sha256": "2ac3394a70106f57a5be99ef79a6d84241653eb589e5d4a7213df1c35d271d5f",
+      "source": "data/UO2_diagonal_seeds_21.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_frozen_basins_197.csv": {
+      "sha256": "3e1b882f66f67d8da2983858dc4e5952dd291fc09189495303aa97720bbea576",
+      "source": "data/UO2_frozen_basins_197.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_high_accuracy_fixed_geometry.csv": {
+      "sha256": "07902a154e1d82a1a346dd0f9316dfeec45fab10ca005d0045d89ae168978ec5",
+      "source": "data/UO2_high_accuracy_fixed_geometry.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_initial_search_213_states.csv": {
+      "sha256": "8dfa02b9d751eb730d2c1bb8e2c2bfb25f7aa0951ffb179d91e2c5a0d1420cf2",
+      "source": "data/UO2_initial_search_213_states.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_ml_model_validation.csv": {
+      "sha256": "2781c5898ef73ff08745855184831e9d9412d2f35cd826f41c6e7e7c5c2b8393",
+      "source": "data/UO2_ml_model_validation.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_ml_round4_pairs.csv": {
+      "sha256": "1e5e730fb90ad0cb61fc85b09e1267416ebaed71bd89f3312b121cc2dd1f3696",
+      "source": "data/UO2_ml_round4_pairs.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_ml_rounds_R1_R3.csv": {
+      "sha256": "ca7cc6c731df0db495bd64340ccb837723b63d4eae8168478ae645a6ab996ec2",
+      "source": "data/UO2_ml_rounds_R1_R3.csv",
+      "review_status": "UO2 summary consistency checked"
+    },
+    "UO2_nondiagonal_projectors_50.csv": {
+      "sha256": "5fd12a72d3335ff0d8cee021c635d8de51fd4f900dae57936d5f7fe35b560003",
+      "source": "data/UO2_nondiagonal_projectors_50.csv",
+      "review_status": "UO2 summary consistency checked"
+    }
+  }
+}
