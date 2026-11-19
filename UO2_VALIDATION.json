@@ -1,7 +1,7 @@
 {
   "date": "2026-11-19",
   "scope": "UO2 data deposit; other oxide completeness not audited",
-  "notebook_code_cells_executed": 73,
+  "notebook_code_cells_executed": 72,
   "notebook_errors": 0,
   "support_source_endpoints": 39,
   "support_site_records": 156,
@@ -20,5 +20,14 @@
   "archived_ML_proposal_replay_evidence": "data/UO2_support/ml_package.zip: VALIDATION.md and validation.json",
   "final_spin_moment_parser": "checked against fixed-cell AFM +--+, FiM +++-, FM ++++",
   "scientific_qualifications": "uo2/COMPLETENESS.md",
-  "upload_base_commit": "6c47a2220c14710379c2ae13f37fabac4a31de3a"
+  "upload_base_commit": "6c47a2220c14710379c2ae13f37fabac4a31de3a",
+  "notebook_display_cleanup": {
+    "removed_columns": [
+      "job_id (latest restart table)",
+      "checkpoint and slurm_state (attempt table)",
+      "source_record (historical AFM table)"
+    ],
+    "removed_section": "Occupation-distance figure (in SI)",
+    "underlying_data_changed": false
+  }
 }
