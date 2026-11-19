@@ -4,7 +4,7 @@ DFT+_U_ calculations of uranium oxides can converge to different electronic stat
 
 **arxiv preprint:** coming_soon :)
 
-This repository contains the calculation inputs, initial and optimized structures, search results, and analysis codes supporting the study. Files are organized by oxide, with documentation describing the calculation settings and datasets.
+This repository contains the calculation inputs, initial and optimized structures, search results, and analysis codes supporting the study. Numerical tables are collected in the shared [data directory](data/README.md), while calculation inputs and structures remain organized by oxide.
 
 **inputs:** Input files for occupation-matrix searches, symmetry tests, structural relaxations, and static electronic-structure calculations.
 
@@ -17,3 +17,21 @@ This repository contains the calculation inputs, initial and optimized structure
 **methods:** Workflow documentation, occupation-matrix construction examples, and analysis codes.
 
 The repository is being assembled. Each oxide’s README describes the available files and identifies any records still to be added.
+
+## Explore the data
+
+Open [uranium_oxides_data.ipynb](uranium_oxides_data.ipynb) to view the supplied tables and analyses. Saved outputs can be viewed on GitHub. To rerun the notebook, download or clone the whole repository so that the notebook, `data/` and `analysis/` remain together.
+
+With Python 3.12, install the tested dependencies and open the notebook in JupyterLab:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install jupyterlab
+jupyter lab uranium_oxides_data.ipynb
+```
+
+The [UO₂ classification files](data/UO2_classification/README.md) include the final occupation matrices, symmetry transformations, all 7,455 pairwise distances and threshold-sensitivity data. The notebook and [standalone classification code](analysis/uo2_classification.py) reproduce 65 AFM, 66 FiM and 66 FM groups from 213 screening calculations.
+
+The notebook also displays supplied U₃O₈, U₃O₇ and U₂O₅ tables. Those datasets have not yet received the same completeness audit. No U₄O₉ tables are included. Restart, relaxation and complete higher-accuracy UO₂ records remain separate additions; this upload does not complete the repository.
+
+The shared `data/` directory is the notebook's source of numerical tables. The original UO₂ CSV copies in `uo2/seeds/` and `uo2/results/` are retained for compatibility and are identical to the corresponding `data/UO2_*.csv` files at this upload.
