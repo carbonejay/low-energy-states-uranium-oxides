@@ -1,6 +1,6 @@
-state_id,magnetic_configuration,released_energy_eV_cell,delta_E_from_high_accuracy_min_meV_cell,delta_E_from_high_accuracy_min_meV_fu,calculation_stage,nupdown_constraint
-UO2_AFM_ML_R4_012,AFM,-116.7649281,0,0,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R4_004,AFM,-116.7648089,0.1191300000016326,0.0297825,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R4_001,AFM,-116.7647275,0.2005799999977853,0.050145,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R3_001,AFM,-116.7646071,0.3209399999946072,0.080235,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ND_024,AFM,-116.764166,0.7620699999932867,0.1905174999983216,high_accuracy_fixed_geometry,FALSE
+state_id,magnetic_configuration,released_energy_eV_cell,delta_E_from_high_accuracy_min_meV_cell,delta_E_from_high_accuracy_min_meV_fu,calculation_stage,nupdown_constraint,source_record,scf_converged
+UO2_AFM_ML_R4_012,AFM,-116.76492805,0.0,0.0,high_accuracy_fixed_geometry,FALSE,reranking/NUPDOWN_FREE/round4_ai_afm_012,True
+UO2_AFM_ML_R4_004,AFM,-116.76480892,0.11913000000163265,0.029782500000408163,high_accuracy_fixed_geometry,FALSE,reranking/NUPDOWN_FREE/round4_ai_afm_004,True
+UO2_AFM_ML_R4_001,AFM,-116.76472747,0.2005799999977853,0.05014499999944633,high_accuracy_fixed_geometry,FALSE,reranking/NUPDOWN_FREE/round4_ai_afm_001,True
+UO2_AFM_ML_R3_001,AFM,-116.76460711,0.3209399999946072,0.0802349999986518,high_accuracy_fixed_geometry,TRUE,reranking/PROSPECTIVE/r3_ai_afm_001,True
+UO2_AFM_ND_024,AFM,-116.76416598,0.7620699999932867,0.19051749999832168,high_accuracy_fixed_geometry,FALSE,reranking/NUPDOWN_FREE/nd_024,True
