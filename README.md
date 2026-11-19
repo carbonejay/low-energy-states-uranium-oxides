@@ -32,8 +32,10 @@ jupyter lab uranium_oxides_data.ipynb
 
 The [UO₂ classification files](data/UO2_classification/README.md) include the final occupation matrices, symmetry transformations, all 7,455 pairwise distances and threshold-sensitivity data. The notebook and [standalone classification code](analysis/uo2_classification.py) reproduce 65 AFM, 66 FiM and 66 FM groups from 213 screening calculations.
 
-The notebook also displays supplied U₃O₈, U₃O₇ and U₂O₅ tables. Those datasets have not yet received the same completeness audit. No U₄O₉ tables are included. Relaxation and complete higher-accuracy UO₂ records remain separate additions; this upload does not complete the repository.
+The notebook also displays supplied U₃O₈, U₃O₇ and U₂O₅ tables. Those datasets have not yet received the same completeness audit. No U₄O₉ tables are included. The UO₂ deposit now includes those records; see its [coverage map and remaining scientific qualifications](uo2/COMPLETENESS.md).
 
 The shared `data/` directory is the notebook's source of numerical tables. The original UO₂ CSV copies in `uo2/seeds/` and `uo2/results/` are retained for compatibility and are identical to the corresponding `data/UO2_*.csv` files at this upload.
 
 The [UO₂ restart checks](data/UO2_restarts/README.md) include seven restarts and two continuations, their original output records, and [code to recompute the comparisons](analysis/uo2_restarts.py). The notebook reports all attempts and clearly marks the unconverged final AFM endpoint.
+
+The [UO₂ supporting records](data/UO2_support/README.md) complete its symmetry, reranking, relaxation and ML data categories. The deposit exposes unresolved convergence and protocol differences; it does not treat every archived endpoint as a converged minimum. The manuscript itself was not edited.
