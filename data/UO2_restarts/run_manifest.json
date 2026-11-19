@@ -1,0 +1,258 @@
+[
+  {
+    "branch": "FM",
+    "seed": "seed_02_f10_f12",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/FM/UO2_DIAG_FM_OCCDIR/seed_02_f10_f12/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FM/seed_02_f10_f12",
+    "job_name": "r09u4_fm02",
+    "checkpoint": "WAVECAR",
+    "checkpoint_bytes": 422964480,
+    "checkpoint_header": {
+      "nkpts": 36,
+      "nbands": 132,
+      "encut": 600.0,
+      "nspin": 2
+    },
+    "parent_energy_eV_cell": -116.41591182,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "1",
+      "ICHARG": "0"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "WAVECAR": "1a12779cf0706b3cbab8adf5a06b484fba5e42ba72befce103461fa45ad7aed8",
+      "INCAR": "d5abd27f9af6132a73e420af8e39139d898b039d3983a9720d98f4e042d8bc56",
+      "run": "047710cb86326b98a746963f5a78233447caeeec9c8c416cd6a47cfdde022c5b"
+    },
+    "stage": "restart",
+    "job_id": "41062212"
+  },
+  {
+    "branch": "FM",
+    "seed": "seed_17_f13_f15",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/FM/UO2_DIAG_FM_OCCDIR/seed_17_f13_f15/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FM/seed_17_f13_f15",
+    "job_name": "r09u4_fm17",
+    "checkpoint": "WAVECAR",
+    "checkpoint_bytes": 422964480,
+    "checkpoint_header": {
+      "nkpts": 36,
+      "nbands": 132,
+      "encut": 600.0,
+      "nspin": 2
+    },
+    "parent_energy_eV_cell": -116.41391095,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "1",
+      "ICHARG": "0"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "WAVECAR": "ba5a1546afc66b581c8a8a8c11cef4d342b302b59b3f2b94fae94d923c304d45",
+      "INCAR": "5c522ba16928c1ae6f329ae6bff0f92c8f6d67b52f6b1ac579511b9019a76ad8",
+      "run": "526ed4dd5e078bd242e2b502777fce072bfc1a79748cc4812479d258f4eeaf5e"
+    },
+    "stage": "restart",
+    "job_id": "41062213"
+  },
+  {
+    "branch": "FM",
+    "seed": "fm_043",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/FM/UO2_ND_FM/fm_043/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FM/fm_043",
+    "job_name": "r09u4_fm043",
+    "checkpoint": "WAVECAR",
+    "checkpoint_bytes": 422964480,
+    "checkpoint_header": {
+      "nkpts": 36,
+      "nbands": 132,
+      "encut": 600.0,
+      "nspin": 2
+    },
+    "parent_energy_eV_cell": -116.7436714,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "1",
+      "ICHARG": "0"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "WAVECAR": "f77acf48eb5c864d87ae4563fd91dff8491ce0df363d39b9292033f31b3f714f",
+      "INCAR": "111b6e37a54e6121b373af34fa343efd3ed5bee99c6554c0e3cd4b977cf314f0",
+      "run": "94ff7ec221559d38143cf7924d74c60573517e931aa621557a14cd1a973e1152"
+    },
+    "stage": "restart",
+    "job_id": "41062214"
+  },
+  {
+    "branch": "FERRI",
+    "seed": "seed_03_f10_f13",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/ferri/UO2_DIAG_FERRI_OCCDIR/seed_03_f10_f13/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FERRI/seed_03_f10_f13",
+    "job_name": "r09u4_fi03",
+    "checkpoint": "CHGCAR",
+    "checkpoint_bytes": 32261505,
+    "checkpoint_header": {
+      "augmentation_blocks": 24
+    },
+    "parent_energy_eV_cell": -116.66555187,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "0",
+      "ICHARG": "1"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "CHGCAR": "e84a3d52cfdea83d3098ef58f2eebf8f43e9ae793c2bc4c6082a0a5841d35df8",
+      "INCAR": "5cbc00fb80a69e1a59ea6b4b41ef4e72cf1db27a51d6169357fff45c31784f82",
+      "run": "7e3324d8c833cef578dbe30ec5827370f1ae174158c0292f6a4736f235592bdb"
+    },
+    "stage": "restart",
+    "job_id": "41062215"
+  },
+  {
+    "branch": "FERRI",
+    "seed": "seed_18_f13_f16",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/ferri/UO2_DIAG_FERRI_OCCDIR/seed_18_f13_f16/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FERRI/seed_18_f13_f16",
+    "job_name": "r09u4_fi18",
+    "checkpoint": "CHGCAR",
+    "checkpoint_bytes": 32261505,
+    "checkpoint_header": {
+      "augmentation_blocks": 24
+    },
+    "parent_energy_eV_cell": -116.66554593,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "0",
+      "ICHARG": "1"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "CHGCAR": "8e3c337c6ef8588a73b82bd1da4f36523136bf53229c375c8bc933ea4015b363",
+      "INCAR": "91fa0487649add08de62d9fe0764ef587070e1bc3df680fcbad32e03c330b6dc",
+      "run": "62ab0ee1bfb34199f80ac2fe16bec2a7360f1c4f7597823c9220b38a5ce9f92b"
+    },
+    "stage": "restart",
+    "job_id": "41062216"
+  },
+  {
+    "branch": "FERRI",
+    "seed": "ferri_048",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/ferri/UO2_ND_FERRI/ferri_048/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FERRI/ferri_048",
+    "job_name": "r09u4_fi048",
+    "checkpoint": "CHGCAR",
+    "checkpoint_bytes": 32261505,
+    "checkpoint_header": {
+      "augmentation_blocks": 24
+    },
+    "parent_energy_eV_cell": -116.75311179,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "0",
+      "ICHARG": "1"
+    },
+    "NUPDOWN": null,
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "CHGCAR": "1704b89ce4fe5a3a28737191226a67e2e30e485c5eab9107d1a1c06f7243025c",
+      "INCAR": "29962a1a3eb6dbc915546495f055b16eed448aa060c50076ab5d28949bc73290",
+      "run": "cbbc1d55de2db2d02341b98ff99380e2cb46a992df9cd6b8b064e26135feab1c"
+    },
+    "stage": "restart",
+    "job_id": "41062217"
+  },
+  {
+    "branch": "AFM",
+    "seed": "nd_029",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/AFM/UO2_ND_AFM/nd_029/released",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/AFM/nd_029",
+    "job_name": "r09u4_af029",
+    "checkpoint": "CHGCAR",
+    "checkpoint_bytes": 32261505,
+    "checkpoint_header": {
+      "augmentation_blocks": 24
+    },
+    "parent_energy_eV_cell": -116.75968871,
+    "settings": {
+      "EDIFF": "1E-8",
+      "ISTART": "0",
+      "ICHARG": "1"
+    },
+    "NUPDOWN": "0",
+    "sha256": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "CHGCAR": "19c264ac58499e43a5121aa4ce23fc0c2b38c36f6e25c904390ad6e182cbe27c",
+      "INCAR": "343982dcb113eb16a66224485880e0b2065e005c4b1054cc213597fa875abcf3",
+      "run": "753f0a46ebfe22aeee56071b288f5b17517b817ffce1a69af43b2e3c0dd94e9f"
+    },
+    "stage": "restart",
+    "job_id": "41062218"
+  },
+  {
+    "branch": "FERRI",
+    "seed": "ferri_048",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/WAVECAR_followup_20261113/FERRI/ferri_048",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/FERRI/ferri_048",
+    "parent_id": "41062217",
+    "parent_TOTEN_eV": "-116.75544996",
+    "checkpoint": "WAVECAR",
+    "NELM": 1600,
+    "EDIFF": 1e-08,
+    "ISTART": 1,
+    "ICHARG": 0,
+    "job_name": "r09w_fi048",
+    "source_hashes": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "WAVECAR": "3a85d19620b45adb83e20810280a9a17ebe3dbfbffc28c5d503e9516297e1bc0"
+    },
+    "job_id": "41202144",
+    "stage": "continuation"
+  },
+  {
+    "branch": "AFM",
+    "seed": "nd_029",
+    "directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/WAVECAR_followup_20261113/AFM/nd_029",
+    "parent": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/R09_RESTART_4x4x4_20261110/AFM/nd_029",
+    "parent_id": "41062218",
+    "parent_TOTEN_eV": "-116.76304837",
+    "checkpoint": "WAVECAR",
+    "NELM": 800,
+    "EDIFF": 1e-08,
+    "ISTART": 1,
+    "ICHARG": 0,
+    "job_name": "r09w_af029",
+    "source_hashes": {
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "POTCAR": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "WAVECAR": "c19a52b76bea1adbbd783fe07fb11bc4941537b7308cf59528aa66786c2d4a2f"
+    },
+    "job_id": "41202145",
+    "stage": "continuation"
+  }
+]

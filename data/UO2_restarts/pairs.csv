@@ -1,0 +1,3 @@
+branch,seed_a,seed_b,screen_abs_delta_meV_cell,screen_rms,restart_abs_delta_meV_cell,restart_abs_delta_meV_fu,restart_rms,both_converged,restart_within_thresholds
+FM,seed_02_f10_f12,seed_17_f13_f15,2.00087,1.6750802381906805e-05,2.00087,0.5002175,2.2759633018642123e-05,True,False
+FERRI,seed_03_f10_f13,seed_18_f13_f16,0.00594,0.0005063121969854742,0.00011,2.75e-05,6.060915267317349e-05,True,True

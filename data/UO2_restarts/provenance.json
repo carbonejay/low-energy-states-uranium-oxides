@@ -1,0 +1,13 @@
+{
+  "verified_on_jed": "2026-11-19",
+  "attempts": 9,
+  "selected_screening_states": 7,
+  "source_archive_sha256": "084609e681a814ce7da7362944a548c7baae7fedf2ebffde2012d6e042a06c4f",
+  "baseline": "../UO2_classification/matrices/*.npz",
+  "energy_quantity": "VASP final electronic free energy TOTEN, eV per U4O8 cell (four UO2 formula units)",
+  "thresholds": {
+    "energy_eV_cell": 0.0001,
+    "matrix_rms": 0.001
+  },
+  "scope": "Seven first restarts and two WAVECAR continuations. Outputs, inputs and scheduler records are supplied. WAVECAR, CHGCAR and POTCAR contents are not included; available starting-file hashes are recorded in run_manifest.json."
+}

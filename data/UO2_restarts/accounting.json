@@ -1,0 +1,83 @@
+[
+  {
+    "JobIDRaw": "41062212",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:01:31",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:06:48",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062213",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:01:27",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:06:44",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062214",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:03:28",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:08:45",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062215",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:03:16",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:08:33",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062216",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:03:05",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:08:22",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062217",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:53:12",
+    "Start": "2026-11-10T20:05:17",
+    "End": "2026-11-10T20:58:29",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41062218",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:53:29",
+    "Start": "2026-11-10T20:06:44",
+    "End": "2026-11-10T21:00:13",
+    "Partition": "infiniband"
+  },
+  {
+    "JobIDRaw": "41202144",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "01:14:08",
+    "Start": "2026-11-13T14:27:30",
+    "End": "2026-11-13T15:41:38",
+    "Partition": "standard"
+  },
+  {
+    "JobIDRaw": "41202145",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:52:53",
+    "Start": "2026-11-13T14:52:04",
+    "End": "2026-11-13T15:44:57",
+    "Partition": "standard"
+  }
+]
