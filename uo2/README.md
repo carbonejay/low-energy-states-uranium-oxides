@@ -5,8 +5,10 @@
 - inputs/ contains three supplied INCAR files and two k-point meshes.
 - structures/initial/POSCAR contains 4 U and 8 O atoms.
 - structures/optimized/CONTCAR is the supplied optimized structure.
-- seeds/ contains 21 diagonal seed definitions and 50 non-diagonal projector definitions.
-- results/ contains initial-search, basin, ML, and high-accuracy summary tables.
+- The shared [data directory](../data/README.md) contains the [21 diagonal seeds](../data/UO2_diagonal_seeds_21.csv) and [50 non-diagonal projectors](../data/UO2_nondiagonal_projectors_50.csv).
+- The shared data directory also contains the [213 initial-search records](../data/UO2_initial_search_213_states.csv), [197-group summary](../data/UO2_frozen_basins_197.csv), ML tables and the five-row AFM higher-accuracy subset.
+- [UO₂ classification data](../data/UO2_classification/README.md) contain final occupation matrices, explicit symmetry transformations, pairwise distances and threshold-sensitivity results.
+- [uranium_oxides_data.ipynb](../uranium_oxides_data.ipynb) displays the tables and recomputes the classification. The original CSVs in `seeds/` and `results/` are retained as compatibility copies; the notebook reads `../data/`.
 
 The structure's atom ordering determines the uranium indices used in occupation matrices and moment columns. The cell contains four UO₂ formula units.
 
@@ -32,4 +34,4 @@ Use the identifiers in each table when joining records. Preserve magnetic_config
 
 The supplied settings describe AFM initialization with ISYM = 0. Exact stage-specific settings for other magnetic branches and the ISYM = 1 tests require additional production inputs and provenance.
 
-The optimized structure's generating state, job, and convergence output need to be linked before assigning it to a specific result-table row. The supplied construction guides describe occupation-matrix examples. Original generation, release, clustering, ML, and plotting scripts remain to be added.
+The optimized structure's generating state, job, and convergence output need to be linked before assigning it to a specific result-table row. The supplied construction guides describe occupation-matrix examples. The [portable classification code](../analysis/uo2_classification.py) and shared notebook now reproduce the initial-search grouping and distance plots. Original generation and release scripts, ML selection code, restart outcomes and full reranking and relaxation records remain to be added.
