@@ -1,0 +1,5 @@
+branch,ISYM0_energy_eV_cell,ISYM1_energy_eV_cell,delta_ISYM1_minus_ISYM0_meV_fu,ISYM0_converged,ISYM1_converged,ISYM0_spin_pattern,ISYM1_spin_pattern,same_input_geometry
+AFM,-116.60371939,-116.60279044,0.23223749999701226,True,True,+-+-,+-+-,True
+FM,-116.76625923,-112.48699253,1069.816675000002,True,True,++++,++++,True
+FiM,-115.54363573,-115.31325244,57.5958225000015,True,True,+---,+---,True
+NM,-107.21841888,-107.21845867,-0.009947500000606624,True,True,0000,0000,True

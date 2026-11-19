@@ -1,0 +1,623 @@
+[
+  {
+    "record_id": "fixed_cell/AFM",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/AFM",
+    "archive": "outputs_fixed_cell.tar.gz",
+    "sha256": {
+      "INCAR": "618212ecfe2df3631085df1403e27e4e212110007b237a4d99ff6675c2d229f0",
+      "OSZICAR": "8e1e33869268bdf2fc1a5eb96fb49ce7b3f8bd6d152f0c34c317981701d2a869",
+      "OUTCAR": "3ccd43c11f7182e7b70994e6c84560d63f458ce1aa13d1b9d8847991d163b141",
+      "CONTCAR": "74027796cc28fcac1e4b14573286e2f888bff5d822f2e97551d9d5c78899ebff",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "6ff035dcc4f031f472a3d412de18015f0b7aecd96f11f0615da0b49285c7168f",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "fixed_cell/FM",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/FM",
+    "archive": "outputs_fixed_cell.tar.gz",
+    "sha256": {
+      "INCAR": "98c4dcab8cf9b07c8a2488c466161de9d311c314c1cd82bc6988b703fb4ca640",
+      "OSZICAR": "34ec830234aa4bb5976764622044fe7c503cb150682ccbcdbea87d119299706a",
+      "OUTCAR": "1ad9f3c89fce47f9400826818eec22f02372a915859e2017168bfb6b8f49f17a",
+      "CONTCAR": "131e5e0fff1302e4381210a6744540f84da8ef61dbd17187cac98decb0696ecf",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "1ae90a1697e2d975b5c642aea8a554f3385e3cf9d5a5ebe680611d0e4e5326a9",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "fixed_cell/ferri",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/ferri",
+    "archive": "outputs_fixed_cell.tar.gz",
+    "sha256": {
+      "INCAR": "b1976c7480aa3c2e20fa224b7bd70c844cfdc342f4133116b4f71a2dca81e13d",
+      "OSZICAR": "ac15ff29e538d7d7a8fb5698f971afd7cc06b0e558197d615b53a90cbba0b86d",
+      "OUTCAR": "fbd4f5676c5bd92192386a4c9d8dcb4e02bbf30f36d953950dd7f612a5b05b7e",
+      "CONTCAR": "b28032cad4eddc763f6b6fb605ab4af38350d92ef981311f5d198b2ebc106f23",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "6e8e7d38714f68f766f67934816c456e85348f47cb8073f8981fa528c16f591f",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "screening_NM",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/NM",
+    "archive": "outputs_screening_NM.tar.gz",
+    "sha256": {
+      "INCAR": "f5d54aca05ee02f99077b7980427c843c5c7b42cc3d0eefede267b92b792c814",
+      "OSZICAR": "936d11dac216b8b5f2d60de3b4bdfa3683ff172b4b960b01f0153af0b40e656b",
+      "OUTCAR": "625b3dfc1b5b3ba3e4fef0ec95e4bcae5ffa75d55f08f767ab7234bab04ea729",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "79980e8257528e945fde0a7805347669aa2c1151298c6590e1f789ed2f819214",
+      "KPOINTS": "5c35d98d3c27209504bfddad5c2d3b2c810fa60c744ae91f2745239108ecb2ea",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/AFM/nd_024",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_024",
+    "archive": "outputs_reranking_AFM.tar.gz",
+    "sha256": {
+      "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
+      "OSZICAR": "2a0123e9d7653fe25f93a4059a64c4d391c1d4121e356ff805c10fe62639938b",
+      "OUTCAR": "df8e5ea944556f9165af2d65cb93be24a41ab9d2f90b4eff0905cf35fa9f46e2",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/AFM/nd_039",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_039",
+    "archive": "outputs_reranking_AFM.tar.gz",
+    "sha256": {
+      "INCAR": "e5397d09b1e9f3bebd9452d0f657f3a8d77c175e30eb69271817ec7667c87d7b",
+      "OSZICAR": "21011245d090252c51770801e390b192cf6fc34233935bbabe544538ad956028",
+      "OUTCAR": "e8be8a598bee7685568fc2f6e64345acdc88dad39a4c481d47cbe062bef33547",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "4dc4e25cc85ac19a9d0ca68cb513b9b796e5a52382e2e61583a6719bbccf328a",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/AFM/nd_029",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_029",
+    "archive": "outputs_reranking_AFM.tar.gz",
+    "sha256": {
+      "INCAR": "d5395d0468b6c07d2755edc490b8679aabb6ccaaaa97b1b4043acb36a7d034e4",
+      "OSZICAR": "1081fdb7609d3edf5a070e55dbc7b965a453dd5534abe9ffb28f7e2c68b29bbd",
+      "OUTCAR": "9bf325ef7f773fcc833c5be354c877be4bbf975790664d1176e750b18cb30e53",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "ac81a008783f1e363314bb8e003d6fffa3ca61b29dea41c71a4a9ec246d775fa",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_024",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_024",
+    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "sha256": {
+      "INCAR": "629f27ac07610a4109adc9a0c8230acfbd9cf16042a6003013ffff6fe2c4ba03",
+      "OSZICAR": "c5a0d59a51958849a35edcf04f1e11c2ec000cd190f1886bfc6e62099f371f55",
+      "OUTCAR": "c7396c0f3e9ba4b4e8bd5e46a78dd317365db3d409c7c36f2c9efeb4aa5e0223",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "77deb9cf34c89dff71246204f2a3ea12c47d414f877922e741c1470a80fa1105",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_039",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_039",
+    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "sha256": {
+      "INCAR": "8659df90da3fedc0a6fb6657bb8a2aa419cb0af293db299cd4ed30508b8f0ba1",
+      "OSZICAR": "29d489a2f3f6735e91d08fce6363e5657939d3d269ce4168c277681fbd6078f9",
+      "OUTCAR": "f053187d4411a1c2d7de3b5a010cbeff19a56e8250f4419450dcbc3ecd288403",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "a6725935dbd5898774a39ae855e78eff00ca83a758f70e3baf2fd7a293db0bd1",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_029",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_029",
+    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "sha256": {
+      "INCAR": "5b94b2702551adc4e925f18f379d4a1f5457a44cc27acd2016be33b53cfffb2c",
+      "OSZICAR": "d7ac7fab3e8d22a86d28dd1d825b19e5f2f06467685819668e12d6930da55aa5",
+      "OUTCAR": "ca56075d5462b66d895f078e4d0aec8a4fa07657bc018068eb85eded961cb13e",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "6c0ed3aab5d4ff9982293bb7e1f67858a34c4a2fa82ee8a7e17e2daf8bb7d853",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_043",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/FERRI/ferri_043",
+    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "sha256": {
+      "INCAR": "2bc5d30650667067700bd3d7a68d33bcd5527c04c31d39acc93e56edfa0bb273",
+      "OSZICAR": "50b4fc6c3223ea1d439d4792b58e3c2069efc706f5d14e55bb6068cf7f08f5a2",
+      "OUTCAR": "c4370fb902f5f67609a0e1eb81a53cdf31cff9678ef9fbc6ae4ff6e2d614487c",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "5d736c3147b80148ded2eefa5d144484e99425914099b8c65a8574c51442752a",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_048",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/FERRI/ferri_048",
+    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "sha256": {
+      "INCAR": "e0ed95f1ef48b59db4642b7bce988dc5a4d5bdf71bbaad7a0eaf517292b8da9b",
+      "OSZICAR": "71b26f0164442c2b313129833bd06042204df5951a100ac19e3e0794fb196a42",
+      "OUTCAR": "f719a1e122bfeb45f135ec820540607c4e4e42692116705496fd10b53c522a6f",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "b4b9d9f8e2f8baacc86bc4d2d73dd88ed086b1343c2f160a494d776a072e2842",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_012",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_012",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "16657cd8a9826a0f30621e21f7be765ac1ec2dde65d56ffdfe28c31047bba478",
+      "OSZICAR": "a1307984ba6338123284c757df243f63410615f9e7a8c88a46f8f15bfa736871",
+      "OUTCAR": "b5711bc148d207a75efc21c2c7d7e507b2d5dde99df956cfcc30dbc73d468a34",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "15bc048f0290c7c4c105b893dd681b1d962a87bf2dba70e2e2f42c11742aa099",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/nd_024",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/nd_024",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
+      "OSZICAR": "22686ee4b1352c2c5bea5f04db6e38786e12ad7031e7600539c6c9c8cae6cb31",
+      "OUTCAR": "a5864a03a650309a4fa2cadcc25f97ea68b357e24478313ec914ee84d70cc59d",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_004",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_004",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "91e8d14083dfbf7cd04925dd4ff26f3f0ae3aa6d2e3202af18ce25f7d3ea44f7",
+      "OSZICAR": "263358a01027b7aafa24d9660ace638687811a0635e05b29e456fdb4cc50a538",
+      "OUTCAR": "7f78ed3812c5f079658dede7eef6ecc0dd413ddfa7808541901b20c8febf0712",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "9f8116d15838d4b9dca2dc4f975557aa02f96bf8f572317dcae8c752859173b6",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/nd_029",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/nd_029",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "3457ce59246e80182164abad34e637f0d3017a0027d069ea9e4280cecad68219",
+      "OSZICAR": "5024f04db47c7254fbf80dbf01f7b995f5ba91254c15b6de185518eae88bc9ee",
+      "OUTCAR": "b15762885f68fa2b1a1deb472c895f7808e10d3f1767b760236b30112ccbc181",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "ac81a008783f1e363314bb8e003d6fffa3ca61b29dea41c71a4a9ec246d775fa",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/r3_ai_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/r3_ai_afm_001",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
+      "OSZICAR": "28777891b9d158f34d113e4b2739048181ab0c4fc7d89dee63d930c73140e7c8",
+      "OUTCAR": "063dbdbcb46afdb4aa125f39d330226875f55aa68278dbd9bb3d194eeedb2a53",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/r2_random_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/r2_random_afm_001",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
+      "OSZICAR": "8aadabcb22cdd05db5795a88800d65e6705bb67463960c8296a71c1b607cfd53",
+      "OUTCAR": "75100463c75f43f405307742c1945a161bf0e89764bf127e1b138a69a87ad4a1",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_001",
+    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "sha256": {
+      "INCAR": "306482721590ae0fd97455e1fa501caf579d6ec8361277a7876a89c389cc99d3",
+      "OSZICAR": "e5d0181268fb3afb27e0ac9f3425c2713c8ec46376861aaf30f0e905a8ff6a08",
+      "OUTCAR": "b9d09ae0197c251b153b83fc8d159f47a86d33300317be44d061927a7fc66423",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "0758f86e97e3682f6cb52fdb039a327e7a50dd38e69989a223e4e8476d856a13",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FM/fm_043",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FM/fm_043",
+    "archive": "outputs_reranking_FM.tar.gz",
+    "sha256": {
+      "INCAR": "111b6e37a54e6121b373af34fa343efd3ed5bee99c6554c0e3cd4b977cf314f0",
+      "OSZICAR": "c622efcab43506db112ce9f2e72139fdfda79228dc19dbb82aac9ccb18d994df",
+      "OUTCAR": "0c64e3763bf51f8a6449a0e493bb5becd56b6b39db2683e09c8ecd10e296f2e0",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "adcd3cbcad5d677291f4008a804a73a798239872da050e7b93036b4aaa1c937e",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_043",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_043",
+    "archive": "outputs_reranking_FERRI.tar.gz",
+    "sha256": {
+      "INCAR": "38b4d24b07953e2e507ebb7c6cbd8e100e0ceb89376c569ba7e51903b60e992b",
+      "OSZICAR": "c0e05512a57bd34f21994ecef8070d073272ea68ffab624987cc670c3843d367",
+      "OUTCAR": "6400782c4c43913153162c5e9cdbde889bbb9385f5bb95e5e7661b694d790af9",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "64fa12d02fd880aaba5704ab2618dfca78328267e3b9b2612466a980376716b5",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_039",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_039",
+    "archive": "outputs_reranking_FERRI.tar.gz",
+    "sha256": {
+      "INCAR": "47df4090eafa481dc73c7630dc263804f032bcb7709d7bd8334e01187a9de19a",
+      "OSZICAR": "13adde16e3e4eefaddb375c7e53a4559cf4d593da1d3fd7f66906fe208560e2f",
+      "OUTCAR": "dad01d8f175c54dd6b2141c9b801a7122cc799d7713507d8cecf57d3a39b232e",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "4e04a5ae66a98a4cad9ea6c69d6b4ef13b7770d9694f0945d72401a3624ec39d",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_048",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_048",
+    "archive": "outputs_reranking_FERRI.tar.gz",
+    "sha256": {
+      "INCAR": "98939b47b90fcfae7f9efeacaa8040d3cea8d1fcb0732791db00db8d09b9f60b",
+      "OSZICAR": "8d462fe4688191b9af1902ece1f042a89846ad480ce5483c24a127bb3bf16b0b",
+      "OUTCAR": "188bfb9de20e24ede38dd9b6c643c813ef2940081cd5fad7908a566475bc5539",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "6e8e7d38714f68f766f67934816c456e85348f47cb8073f8981fa528c16f591f",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r3_ai_afm_004",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r3_ai_afm_004",
+    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "sha256": {
+      "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
+      "OSZICAR": "0bc1aebeb6fac27b5661e12a8ca13fe4e32a1fe4d8972e995faa559fdcc945e4",
+      "OUTCAR": "af7eaef417a045d22cf99cce0e41d72163ec64e536f4af74789e3188ad546876",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r3_ai_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r3_ai_afm_001",
+    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "sha256": {
+      "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
+      "OSZICAR": "5aa88704795c8fc093792b9dd4afbbcd5bc09bd56167dbb48b6cf8dde0e3da11",
+      "OUTCAR": "eee3fbd00624b32f1028b3fe48cfc5b9cd6d420da0d8661ac31a0822777a0dfa",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r2_random_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r2_random_afm_001",
+    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "sha256": {
+      "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
+      "OSZICAR": "a7e5d699cd388b5b82b8f30c31065cb43123a151c9dabb7c5b364c888dc9f5eb",
+      "OUTCAR": "b2e377b001c4e25afe97def0cb883cf4b68cc8a3f166e0357dce370f1f550d29",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "2753012a82fb88e176923f2428f68610f9d135a1cad84018c92428c3dd34d772",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_012",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_012",
+    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "sha256": {
+      "INCAR": "aa386a3ac1a1aefea26c1f1d9f035b6a4c12d263f3f63f22ab526afc35deb8ba",
+      "OSZICAR": "d347ca9b013a071ffaff7dd879911767ff826ebbf8426c78d780b26fd15784f9",
+      "OUTCAR": "40865b7c804513267763daf4a39ad1e23200966242bff561cf4774bd78fec1c0",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "643bb7146c4b33975eadd5afd2e1264d03aa7df5d4a764bc86a08f9a3969daa0",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_001",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_001",
+    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "sha256": {
+      "INCAR": "45e8c5bc1f9b2a9b202ef6caab700c34dfa9bffb8ca21ceefe5868ececb65977",
+      "OSZICAR": "de44141b4450468b066cb5355b58b5614ea604488dfae504310556668db6f17a",
+      "OUTCAR": "6f7ec2f26bca4fdd298869bccdae9b987885612e601d6d138f37e423a671891d",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "8b74cdb4f87474723a2d0bba388f0c5bfa98aa71d6fd783ee854776ccb705a9c",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_004",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_004",
+    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "sha256": {
+      "INCAR": "d2bf72887f01f1d8354d3ce71a7419ead20a1246663ba9fe11ab812ca83ddc99",
+      "OSZICAR": "da749551a1268f58ccb894d62ebb6b35525a63aae13a56ca8d2f905669d5c9d9",
+      "OUTCAR": "af26ab7f884d4e4e4184f318431bbf149c6e38f94b6f4dc9295768597ec1813c",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "666cf1c508b741d9e9444c1425949af62e96ca4d19fe07ec979ae4c070c83aa9",
+      "run": "9167adb2a515a3bc9643ffa30a2d9a961bdc7d05a2da258c2ced2349699c2ecd",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym0/NM_isym0",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/NM_isym0",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "d41bb100a2501ff8fc07434c9542541de1a578610b64e4dfb05b1b7f0da367c1",
+      "OSZICAR": "502b9a5f9df21fc3c54866150468adb08b8f3eb05fa1340b8d47501bd998ef52",
+      "OUTCAR": "3c3baacac8d9874175f06d2490c11e23c305b3a224ee509456aa31590bc10abe",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "99db1e5eb24c3eda2527bfd5b620d7d63549c9b2975fcdf66df281f9666f04bb",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym0/AFM_isym0",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/AFM_isym0",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "229f362731b3acc4e82fa54ff4019c5b5b79b53a3b8495cefbe38d77bd676e40",
+      "OSZICAR": "fc329bdcb92f8db74de0f4ca968e82f7575fbd9aa1c4bbb0d2db0af5354152af",
+      "OUTCAR": "5c4a6288073d6d54aab52c4b12d32a77192acbf6ff4b36d4522a6cc39b7cfc46",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "2e47d14656baf55739e936adcff6dc09c1ea724fcf09a643c191be3839122b2a",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym0/FiM_isym0",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/FiM_isym0",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "84192fadb2a827685f577e9b4dead29ee528526aa4a626624a9cb7118e5383ff",
+      "OSZICAR": "0b98e3077815091cb5c64b4244792505aeaad7846b46edc1dbc22aea5e3e649d",
+      "OUTCAR": "7ff99154688cf0c8427d8541e397502c1222e6a9054755d3287b05ee7ea68337",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "23fb075de48d54c411b608bb3c6c54cf1370c36f8790fb30a321fc233a1c1d5d",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym0/FM_isym0",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/FM_isym0",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "808f035c874af131e8fefffdf5798bc4a41dd7905241882cbcbe15dab12a650b",
+      "OSZICAR": "06c478b89a45cb5b269859ed8380225f19c10b0c2ed6869e77e8ef8aef72e70d",
+      "OUTCAR": "f6cd36cb8b73f7f28de52e059422b3e460d11da92c59b60d2f983b2112ec19ef",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "9c6981776b30f42ba666bfd576c3c84523857012326778bc410f26ceb1da1f14",
+      "run": "c9ba1778b8976abed676eb1fd9d71ae8a939afd5fb2f920e9f0e627e69fa9c9e",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym1/FiM_isym1",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/FiM_isym1",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "839e28946d3f5f923b85e71062082ec7c66ed0f0e20525a9a072b08087c9349b",
+      "OSZICAR": "03b6bcafd289f4310c3c88a20e28be128b9dc3b1cefdfc68ef0de201c7f610eb",
+      "OUTCAR": "0a1175100fb9937663ccc04d34ae8121a5c2118e4ab1435ef1460d606d4c03ab",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "ce2a71d94c83b0a88b25a2a3dbf072f7b60860f83927c6076e47a3f9397c02eb",
+      "run": "24b3920aa67a3f7c3854b3e310bf6a8061b7ebfae9a2ac95c63f27a2b8aabfd2",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym1/NM_isym1",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/NM_isym1",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "fbfd1a0b2174f90031e75a0d49385ffa9e02865830fc3632bb377f444537abc0",
+      "OSZICAR": "301c8370758dbb6444a7d8e6ef3d1f2445c9e4c9249dbfbb4165035d90129ab4",
+      "OUTCAR": "fa1f7454a4cdd17a0cffd57165f640388f54548dde5eedc8014ed1b041bb1767",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "ce2a71d94c83b0a88b25a2a3dbf072f7b60860f83927c6076e47a3f9397c02eb",
+      "run": "8524fceb9bdb3bda16a3c20968efdb56d7cb559980b219de843ea3872c82e395",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym1/AFM_isym1",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/AFM_isym1",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "e6e3ef10a0207a2ad338498e8cd52b01bdd28856ee88d72e1d9f4a33fd9f07b0",
+      "OSZICAR": "7d58fa5df5af3ea30f17e8f4fd193a2821f36f64eacfe7159830e5eb1fa2d7d4",
+      "OUTCAR": "8642f86fba9791a1a73ddfe45910dba6c40a0934ae1adb63dde515b003c5ac3d",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "1dff7191a681a518b11974a08f495367423afed63f7968869093e4124be979e6",
+      "run": "2e47d14656baf55739e936adcff6dc09c1ea724fcf09a643c191be3839122b2a",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "symmetry/isym1/FM_isym1",
+    "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/FM_isym1",
+    "archive": "outputs_symmetry.tar.gz",
+    "sha256": {
+      "INCAR": "e7297bc0d35e9da95cebb0199d9240a2bf088c324751dcaf4c87475b244c939a",
+      "OSZICAR": "c0665f3665abea0cc90c00cabeaf20bb268e1745a22685bee19a0a92cb8a824f",
+      "OUTCAR": "74488d9e367e6865c32cd8192a0730180339ee7455d9af6f253228dfd0ef7f62",
+      "CONTCAR": "e3900e5cd827295af044129fb96b47eaebe0c6bff12ca2b013b65bc42ab20e69",
+      "POSCAR": "d51925a29871fb233f6804d9d7f001b72c10af5f83e2804469d48bea5382b63d",
+      "IBZKPT": "ce2a71d94c83b0a88b25a2a3dbf072f7b60860f83927c6076e47a3f9397c02eb",
+      "run": "c465c8773269a41655601a28a4f8d7dbe44290a2be83f0958552834e4ea5c5f4",
+      "KPOINTS": "a8b5c07d89e373ca91ab18ea7395a662e194511c0f410ce8034bd687930a5ea0",
+      "PAW_identifiers.json": "87906cbd67d12bb7df5498f03f59ad67876855856a71c174af047f1a69ff8b9f"
+    }
+  },
+  {
+    "record_id": "full_cell/AFM_relaxation",
+    "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_V6/confirm",
+    "archive": "outputs_full_cell.tar.gz",
+    "sha256": {
+      "INCAR": "d96350bd7fb03346f549967e68f6226ae1483cd7d53560e8f9ba1736cb565fc0",
+      "OSZICAR": "7a5a67486509f09514f6a24c57df0f41d6a47556d10db8cab6881541d2aed103",
+      "OUTCAR": "9a1a1b6303b20838ae0994538660a5d56c447c47b7cec6a81c5162cc9acaa302",
+      "CONTCAR": "08d2b93808b43ac0897889086668a03ee12946510e10acddc489a9f1c47ac310",
+      "POSCAR": "8e47a75fb8606a3791aa0f5d1b33cb19e322a64a913c035c202c63fd161c3645",
+      "run": "ffd4bd0bfb83691e317ccfe9ee310ea72be0134c7d659fde6ff2ba5425c6cfe0",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c"
+    }
+  },
+  {
+    "record_id": "full_cell/AFM_static",
+    "source_directory": "/scratch/jcarbone/cross_oxide_recovery_20261024/uo2",
+    "archive": "outputs_full_cell.tar.gz",
+    "sha256": {
+      "INCAR": "dffd79f27591c7eba7218a82b8e993e876fe58a0026d8c2c91b4daf387a5fb1b",
+      "OSZICAR": "846dc6c8921cbec4ad512e8fd3d567d4fec29d984e5b6ca3dd5f350e86dc5bae",
+      "OUTCAR": "5d85dfd9b122d716f28257430eaddd5924db0cf329cfd79fd5078865a05dcd76",
+      "endpoint.json": "0f27fafd81fede67dad2420e3d2bbac7bfd351856e3785f7a339f6024b437181",
+      "CONTCAR": "4f28ea6f47429d307c2a6a4587999a1b58f20dc9233b3ef608f3850f35f0eae4",
+      "POSCAR": "08d2b93808b43ac0897889086668a03ee12946510e10acddc489a9f1c47ac310",
+      "run": "48aa3a21f8fd0b144f9e9035ae6939d11bf537b84c7d4a3e12f1bee518dfaab9",
+      "KPOINTS": "4a7b6f3f8ee7b058453b9c5ec75b56a9bbf4c058d2b91602144718bf1f03705c"
+    }
+  }
+]

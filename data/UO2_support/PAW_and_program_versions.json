@@ -1,0 +1,538 @@
+[
+  {
+    "record_id": "fixed_cell/AFM",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "fixed_cell/FM",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "fixed_cell/ferri",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "screening_NM",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/AFM/nd_024",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/AFM/nd_039",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/AFM/nd_029",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_024",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_039",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_029",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_043",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_048",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_012",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/nd_024",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_004",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/nd_029",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/r3_ai_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/r2_random_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FM/fm_043",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_043",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_039",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/FERRI/ferri_048",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r3_ai_afm_004",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r3_ai_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/PROSPECTIVE/r2_random_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_012",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_001",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "reranking/ROUND4/ai_afm_004",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym0/NM_isym0",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym0/AFM_isym0",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym0/FiM_isym0",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym0/FM_isym0",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym1/FiM_isym1",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym1/NM_isym1",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym1/AFM_isym1",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "symmetry/isym1/FM_isym1",
+    "vasp_version": "vasp.5.4.4.18Apr17-6-g9f103f2a35 (build May 22 2026 18:42:05) complex           ",
+    "sha256": "94274f8ca578d2f47fadb8d919f80f1d5d605e2eb2107174c51cf6f66fdeb462",
+    "size": 488742,
+    "identifiers": [
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "POMASS =  238.029; ZVAL   =   14.000    mass and valenz",
+      "LEXCH  = PE",
+      "TITEL  = PAW_PBE O 08Apr2002",
+      "POMASS =   16.000; ZVAL   =    6.000    mass and valenz"
+    ]
+  },
+  {
+    "record_id": "full_cell/AFM_relaxation",
+    "vasp_version": "vasp.6.6.0 06Mar2026 (build Mar 17 2026 16:06:17) complex                      ",
+    "identifiers": [
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "TITEL  = PAW_PBE O 08Apr2002"
+    ],
+    "sha256": "not_recorded_in_this_archive"
+  },
+  {
+    "record_id": "full_cell/AFM_static",
+    "vasp_version": "vasp.6.6.0 06Mar2026 (build Mar 17 2026 16:06:17) complex                      ",
+    "identifiers": [
+      "TITEL  = PAW_PBE U 06Sep2000",
+      "TITEL  = PAW_PBE O 08Apr2002"
+    ],
+    "sha256": "not_recorded_in_this_archive"
+  }
+]
