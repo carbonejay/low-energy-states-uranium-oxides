@@ -34,4 +34,8 @@ Use the identifiers in each table when joining records. Preserve magnetic_config
 
 The supplied settings describe AFM initialization with ISYM = 0. Exact stage-specific settings for other magnetic branches and the ISYM = 1 tests require additional production inputs and provenance.
 
-The optimized structure's generating state, job, and convergence output need to be linked before assigning it to a specific result-table row. The supplied construction guides describe occupation-matrix examples. The [portable classification code](../analysis/uo2_classification.py) and shared notebook now reproduce the initial-search grouping and distance plots. Original generation and release scripts, ML selection code, restart outcomes and full reranking and relaxation records remain to be added.
+The optimized structure's generating state, job, and convergence output need to be linked before assigning it to a specific result-table row. The supplied construction guides describe occupation-matrix examples. The [portable classification code](../analysis/uo2_classification.py) and shared notebook now reproduce the initial-search grouping and distance plots. Original generation and release scripts, ML selection code and full reranking and relaxation records remain to be added.
+
+## Restart checks
+
+The [restart dataset](../data/UO2_restarts/README.md) contains seven first restarts and two WAVECAR continuations at the original 4×4×4 mesh. The [shared notebook](../uranium_oxides_data.ipynb) parses the supplied outputs and verifies energies, convergence, spin patterns and occupation-matrix comparisons. Six of seven latest endpoints converged; the final AFM `nd_029` continuation did not. These selected checks do not establish local energetic stability for all 197 screening groups.
