@@ -1,20 +1,5 @@
-# Effect of crystallographic symmetry on UO₂
+# Historical symmetry-test inputs
 
-Eight prepared INCAR files compare ISYM = 0 and ISYM = 1 for AFM, FiM, FM, and NM initializations in a 12-atom UO₂ cell (4 U and 8 O).
+The eight saved INCAR files in this directory allow relaxation (NSW=36, IBRION=2, ISIF=3). The associated executed OUTCAR files instead report NSW=0 and IBRION=−1, one ionic step, and unchanged geometry. These historical input files are retained unchanged and must not be described as exact production inputs for a relaxation result.
 
-| File prefix | ISPIN | Initial U MAGMOM values |
-|---|---|---|
-| INCAR_AFM | 2 | 2, −2, 2, −2 |
-| INCAR_FiM | 2 | 2, −2, −2, −2 |
-| INCAR_FM | 2 | 2, 2, 2, 2 |
-| INCAR_NM | 1 | N/A |
-
-**KPOINTS**
-
-Automatic mesh 
-0            
-Gamma
- 4 4 4    
-0.0 0.0 0.0
-
-
+The [support dataset](../../data/UO2_support/README.md) contains all eight original outputs, energies, moments, final occupation matrices and eigenvalues. It also supplies explicitly reconstructed fixed-geometry cold-start examples. Those examples do not reproduce undistributed wavefunctions and need not converge to identical orbital solutions.
