@@ -4,6 +4,7 @@ The UO₂ data deposit includes the initial occupation search, state classificat
 
 Open the root [uranium_oxides_data.ipynb](../uranium_oxides_data.ipynb) after downloading the entire repository. Numerical tables for every oxide share `data/`; the UO₂ notebook also recomputes results from deposited matrices and selected original outputs.
 
+- [Symmetry-test inputs](symmetry_tests/README.md): fixed-geometry and fixed-cell optimization inputs.
 - [Classification](../data/UO2_classification/README.md): 213 screening calculations, 197 groups, final occupation matrices, symmetry transformations, distances and threshold checks.
 - [Restarts](../data/UO2_restarts/README.md): seven first restarts and the final ferri_048 and nd_029 continuations, with convergence status and energy/matrix comparisons.
 - [Supporting records](../data/UO2_support/README.md): symmetry tests, all seven initial reranking candidates and their continuations, matched AFM comparisons, fixed/full-cell relaxation records, PAW/version metadata, ML and occupation-generation code packages.
