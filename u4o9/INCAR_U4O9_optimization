@@ -1,0 +1,72 @@
+#############################################################################################
+# VASP 5.4.4 + OCCDIR patch                                                                 #
+# https://github.com/WatsonGroupTCD/Occupation-matrix-control-in-VASP/blob/master/README.md #
+# Allen, J. P. & Watson, G. W.                                                              #
+# Occupation matrix control of d- and f-electron localisations using DFT + U.               # 
+# Phys. Chem. Chem. Phys. 16, 21016 (2014).                                                 #
+#                                                                                           #
+# Uranium oxide:                                                                            #
+# 414-atom U4O8.9375 cell (128 U, 286 O):                                                   #
+# Structural model derived from the experimentally determined structure 828-atom U4O9 cell: #
+# Bevan, D. J. M., Grey, I. E. & Willis, B. T. M.                                           #
+# The crystal structure of β-U4O9−y.                                                        #
+# Journal of Solid State Chemistry 61, 1–7 (1986).                                          #
+#############################################################################################
+
+SYSTEM = U4O9_optimization
+
+# --- run setup ---
+ISTART   = 1        # restart with constant energy cut-off, WAVECAR read
+ICHARG   = 0        # Calculate the charge density from initial wave functions
+LWAVE    = .TRUE.   # wavefunctions are written as WAVECAR
+LCHARG   = .TRUE.   # charge density is written as CHGCAR
+LORBIT   = 11       # Selects a projection method onto local quantum n. (lm) and writes PROCAR/PROOUT
+
+# --- parallelization (cluster-specific, doesn't change the physics) ---
+NCORE    = 18       # controls how many MPI ranks collaborate on a single band
+KPAR     = 1        # determines the n. of k-points treated in parallel, multiple of NCORE*KPAR
+LREAL    = Auto     # projection done in real space
+
+# --- accuracy ---
+ENCUT    = 600      #  energy cutoff for the plane-wave basis set in eV
+PREC     = Accurate # 'precision' mode
+ADDGRID  = .TRUE.   # finer grid for augmentation charges
+LASPH    = .TRUE.   # aspherical PAW terms, needed for f electrons + U
+
+# --- SCF ---
+ALGO     = All      # blocked Davidson + all-band conjugate gradient
+EDIFF    = 1E-5     # global break condition for the electronic SC-loop in eV
+NELM     = 300      # generous cap, constrained states converge slowly
+NELMIN   = 4        # minimum number of electronic self-consistency steps
+NBANDS   = 2112     # total number of KS or QP orbitals in the calculation
+ISMEAR   = 0        # Gaussian smearing
+SIGMA    = 0.05     # width of the smearing in eV
+
+# --- mixing ---
+AMIX     = 0.10
+BMIX     = 0.0001
+AMIX_MAG = 0.40
+BMIX_MAG = 0.0001
+MAXMIX   = 45
+LMAXMIX  = 6        # for f-elements
+
+# --- geometry optimization ---
+NSW      = 100      # maximum number of ionic steps
+IBRION   = 2        # conjugate gradient
+EDIFFG   = -0.08    # break condition for the ionic relaxation loop
+ISYM     = 0        # spatial symmetry disabled
+ISIF     = 3        # allow relaxation of atomic positions, cell shape, and cell volume
+POTIM    = 0.15     # scaling factor for ionic relaxation step widths
+TIME     = 0.05     # electronic minimization time-step parameter
+
+# --- magnetism ---
+ISPIN    = 2        # collinear spin-polarized calculation
+MAGMOM = 2.0 -2.0 -2.0 2.0 -2.0 -2.0 2.0 2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 -2.0 -2.0 -2.0 2.0 2.0 2.0 2.0 -2.0 -2.0 -2.0 2.0 -2.0 -2.0 2.0 2.0 -2.0 -2.0 2.0 2.0 2.0 2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 -2.0 -2.0 2.0 2.0 -2.0 2.0 2.0 -2.0 2.0 -2.0 -2.0 -2.0 -2.0 2.0 2.0 2.0 2.0 -2.0 -2.0 -2.0 2.0 2.0 -2.0 -2.0 -2.0 2.0 -2.0 -2.0 2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 2.0 -2.0 2.0 -2.0 2.0 2.0 2.0 -2.0 -2.0 -2.0 -2.0 -2.0 2.0 -2.0 2.0 2.0 -2.0 -2.0 -2.0 2.0 2.0 2.0 2.0 -2.0 -2.0 2.0 -2.0 -2.0 2.0 -2.0 -2.0 2.0 2.0 -2.0 2.0 2.0 2.0 2.0 -2.0 -2.0 286*0.0 # 64 U up 64 U down and 286 O at zero
+
+# --- DFT+U ---
+LDAU      = .TRUE.    # DFT+U 
+LDAUTYPE  = 2         # Dudarev only U-J matters
+LDAUL     = 3 -1      # per species: U gets f (l=3), O gets nothing
+LDAUU     = 4.5 0.0   # U, Coulomb interaction, 4.5 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUJ     = 0.54 0.0  # J, Screened exchange energy, 0.54 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUPRINT = 2         # dump occupation matrices to OUTCAR
