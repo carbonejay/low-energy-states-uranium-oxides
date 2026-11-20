@@ -1,0 +1,57 @@
+#############################################################################################
+# Uranium oxide:                                                                            #
+# 12-atom UO2 cell (4 U, 8 O):                                                              #
+# Leinders, G., Cardinaels, T., Binnemans, K. & Verwerft, M.                                #
+# Accurate lattice parameter measurements of stoichiometric uranium dioxide.                #
+# Journal of Nuclear Materials 459, 135–142 (2015).                                         #
+#############################################################################################
+
+SYSTEM = UO2_NM_ISYM_0_opt
+
+# --- run setup ---
+ISTART    = 1        # restart with constant energy cut-off, WAVECAR read
+ICHARG    = 1        # read the charge density from CHGCAR file
+LWAVE     = .TRUE.   # wavefunctions are written as WAVECAR
+LCHARG    = .TRUE.   # charge density is written as CHGCAR
+LORBIT    = 11       # Selects a projection method onto local quantum n. (lm) and writes PROCAR/PROOUT
+
+# --- parallelization (cluster-specific, doesn't change the physics) ---
+NCORE     = 4        # controls how many MPI ranks collaborate on a single band
+KPAR      = 4        # determines the n. of k-points treated in parallel, multiple of NCORE*KPAR
+NBLOCK    = 1        # XDATCAR written; PCF+DOS sampled every NBLOCK ionic steps
+KBLOCK    = 50       # PCDAT/DOS averaged and written every KBLOCK*NBLOCK steps
+IWAVPR    = 1        # Between ionic steps, extrapolate charge density only; wavefunctions not extrapolated
+
+# --- accuracy ---
+ENCUT     = 600      #  energy cutoff for the plane-wave basis set in eV
+LASPH     = .TRUE.   # aspherical PAW terms, needed for f electrons + U
+
+# --- SCF ---
+EDIFF     = 1E-5     # global break condition for the electronic SC-loop in eV
+NELM      = 999      # generous cap, constrained states converge slowly
+NELMIN    = 8        # minimum number of electronic self-consistency steps
+ISMEAR    = 0        # Gaussian smearing
+SIGMA     = 0.10     # width of the smearing in eV
+
+# --- mixing ---
+LMAXMIX   = 6        # for f-elements
+
+# --- geometry: fixed structure ---
+NSW       = 150      # maximum number of ionic steps
+IBRION    = 2        # conjugate gradient
+EDIFFG    = -0.01    # break condition for the ionic relaxation loop
+IBRION    = 2        # conjugate gradient, how the crystal structure changes during the calculation
+ISYM      = 0        # spatial symmetry disabled
+ISIF      = 2        # allow relaxation of atomic positions
+
+# --- magnetism ---
+ISPIN     = 1                         # non-spin-polarized calculation
+#MAGMOM    = 2.0 2.0 2.0 2.0 8*0.0     # 4 U up and 8 O at zero
+
+# --- DFT+U ---
+LDAU      = .TRUE.   # DFT+U 
+LDAUTYPE  = 2        # Dudarev only U-J matters
+LDAUL     = 3 -1     # per species: U gets f (l=3), O gets nothing
+LDAUU     = 4.5 0.0  # U, Coulomb interaction, 4.5 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUJ     = 0.54 0.0 # J, Screened exchange energy, 0.54 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUPRINT = 1        # controls the verbosity of a DFT+U calculation
