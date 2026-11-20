@@ -1,0 +1,57 @@
+#############################################################################################
+# VASP 5.4.4 + OCCDIR patch                                                                 #
+# https://github.com/WatsonGroupTCD/Occupation-matrix-control-in-VASP/blob/master/README.md #
+# Allen, J. P. & Watson, G. W.                                                              #
+# Occupation matrix control of d- and f-electron localisations using DFT + U.               # 
+# Phys. Chem. Chem. Phys. 16, 21016 (2014).                                                 #
+#                                                                                           #
+# Uranium oxide:                                                                            #
+# 128-atom UO3 cell (32 U, 96 O)                                                            #
+# Loopstra, B. O., Taylor, J. C. & Waugh, A. B.                                             #
+# Neutron powder profile studies of the gamma uranium trioxide phases.                      #
+# Journal of Solid State Chemistry 20, 9–19 (1977).                                         # 
+#############################################################################################
+
+SYSTEM = UO3_optimization
+
+# --- run setup ---
+ISTART       = 0        # begin from scratch, no WAVECAR read
+ICHARG       = 2        # take superposition of atomic charge densities
+LWAVE        = .TRUE.   # wavefunctions are written as WAVECAR
+LCHARG       = .TRUE.   # charge density is written as CHGCAR
+LORBIT       = 11       # Selects a projection method onto local quantum n. (lm) and writes PROCAR/PROOUT
+
+# --- parallelization (cluster-specific, doesn't change the physics) ---
+NCORE        = 4        # controls how many MPI ranks collaborate on a single band
+KPAR         = 4        # determines the n. of k-points treated in parallel, multiple of NCORE*KPAR
+LREAL        = Auto     # projection done in real space
+
+# --- accuracy ---
+ENCUT        = 600      # energy cutoff for the plane-wave basis set in eV
+PREC         = Accurate # 'precision' mode
+ADDGRID      = .TRUE.   # finer grid for augmentation charges
+LASPH        = .TRUE.   # aspherical PAW terms, needed for f electrons + U
+
+# --- SCF ---
+ALGO         = All      # blocked Davidson + all-band conjugate gradient
+EDIFF        = 1E-8     # global break condition for the electronic SC-loop in eV
+NELM         = 100      # generous cap, constrained states converge slowly
+ISMEAR       = 0        # Gaussian smearing
+SIGMA        = 0.05     # width of the smearing in eV
+
+# --- mixing ---
+AMIX         = 0.1
+BMIX         = 0.0001
+AMIX_MAG     = 0.4
+BMIX_MAG     = 0.0001
+LMAXMIX      = 6        # needed for f electrons (default 2 is too low)
+
+# --- geometry optimization ---
+NSW          = 200      # maximum number of ionic steps
+IBRION       = 2        # conjugate gradient
+EDIFFG       = -0.001   # break condition for the ionic relaxation loop
+ISYM         = 0        # spatial symmetry disabled
+ISIF         = 3        # allow relaxation of atomic positions, cell shape, and cell volume
+
+# --- magnetism ---
+ISPIN        = 1        # collinear non-spin-polarized calculation
