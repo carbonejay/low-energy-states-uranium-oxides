@@ -1,0 +1,72 @@
+#############################################################################################
+# VASP 5.4.4 + OCCDIR patch                                                                 #
+# https://github.com/WatsonGroupTCD/Occupation-matrix-control-in-VASP/blob/master/README.md #
+# Allen, J. P. & Watson, G. W.                                                              #
+# Occupation matrix control of d- and f-electron localisations using DFT + U.               # 
+# Phys. Chem. Chem. Phys. 16, 21016 (2014).                                                 #
+#                                                                                           #
+# Uranium oxide:                                                                            #
+# 200-atom U3O7 cell (60 U, 140 O):                                                         #
+# Leinders, G. et al.                                                                       #
+# Charge localization and magnetic correlations in the refined structure of U3O7.           #
+# Inorganic Chemistry 60, 10550–10564 (2021).                                               #
+#############################################################################################
+
+SYSTEM = U3O7_high_accuracy
+
+# --- run setup ---
+ISTART    = 1         # restart with constant energy cut-off, WAVECAR read
+ICHARG    = 0         # Calculate the charge density from initial wave functions
+LWAVE     = .TRUE.    # wavefunctions are written as WAVECAR
+LCHARG    = .TRUE.    # charge density is written as CHGCAR
+LORBIT    = 11        # Selects a projection method onto local quantum n. (lm) and writes PROCAR/PROOUT
+
+# --- parallelization (cluster-specific, doesn't change the physics) ---
+NCORE     = 4         # controls how many MPI ranks collaborate on a single band
+KPAR      = 4         # determines the n. of k-points treated in parallel, multiple of NCORE*KPAR
+LREAL     = Auto      # projection done in real space
+
+# --- accuracy ---
+ENCUT     = 600       #  energy cutoff for the plane-wave basis set in eV
+PREC      = Accurate  # 'precision' mode
+ADDGRID   = .TRUE.    # finer grid for augmentation charges
+LASPH     = .TRUE.    # aspherical PAW terms, needed for f electrons + U
+
+# --- SCF ---
+ALGO      = VeryFast  # RMM-DIIS
+EDIFF     = 1E-8      # global break condition for the electronic SC-loop in eV
+NELM      = 300       # generous cap, constrained states converge slowly
+NELMIN    = 6         # minimum number of electronic self-consistency steps
+NBANDS    = 1062      # total number of KS or QP orbitals in the calculation
+ISMEAR    = 0         # Gaussian smearing
+SIGMA     = 0.05      # width of the smearing in eV
+
+# --- mixing ---
+AMIX      = 0.02
+BMIX      = 0.0001
+AMIX_MAG  = 0.04
+BMIX_MAG  = 0.0001
+IMIX      = 4
+MAXMIX    = 45
+LMAXMIX   = 6         # for f-elements
+
+# --- geometry: fixed structure ---
+NSW       = 0         # no ionic steps
+IBRION    = 2         # inactive at NSW = 0
+#EDIFFG   = -0.001    # break condition for the ionic relaxation loop
+ISYM      = 0         # spatial symmetry disabled
+
+# --- magnetism ---
+ISPIN    = 2                                                       # collinear spin-polarized calculation
+MAGMOM   = 4*0.0 8*1.0 8*1.0 8*1.0 8*1.0 8*2.0 8*2.0 8*2.0 140*0.0 # 4*N/A 32 U up 24 U up and 140 O at zero
+
+# --- DFT+U ---
+LDAU      = .TRUE.    # DFT+U 
+LDAUTYPE  = 2         #  Dudarev only U-J matters
+LDAUL     = 3 -1      # per species: U gets f (l=3), O gets nothing
+LDAUU     = 4.5 0.0   # U, Coulomb interaction, 4.5 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUJ     = 0.54 0.0  # J, Screened exchange energy, 0.54 eV (U (4.5) - J (0.54) = U_eff (3.96) eV on U)
+LDAUPRINT = 2         # dump occupation matrices to OUTCAR
+
+# --- OCCDIR: occupation matrix constraint ---
+#OCCEXT    = 1         # Read occupation matrices from OCCMATRIX for the DFT+U correction
