@@ -39,3 +39,5 @@ The shared `data/` directory is the notebook's source of numerical tables. The o
 The [UO₂ restart checks](data/UO2_restarts/README.md) include seven restarts and two continuations, their original output records, and [code to recompute the comparisons](analysis/uo2_restarts.py). The notebook reports all attempts and clearly marks the unconverged final AFM endpoint.
 
 The [UO₂ supporting records](data/UO2_support/README.md) complete its symmetry, reranking, relaxation and ML data categories. The deposit exposes unresolved convergence and protocol differences; it does not treat every archived endpoint as a converged minimum. The manuscript itself was not edited.
+
+The [UO₂ symmetry-test inputs](uo2/symmetry_tests/README.md) are organized into fixed-geometry calculations and fixed-cell optimizations.

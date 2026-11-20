@@ -42,7 +42,10 @@ low-energy-states-uranium-oxides/
     structures/initial/POSCAR    unchanged reference, included here
     structures/optimized/       existing files
     methods/                     existing files
-    symmetry_tests/              existing files
+    symmetry_tests/
+      README.md
+      fixed_geometry/           fixed-geometry INCAR files
+      optimizations/            fixed-cell relaxation INCAR files
 
 One notebook and one shared data directory
 
