@@ -15,7 +15,7 @@ The UO₂ deposit covers the data categories requested by the manuscript and Sup
 | Fixed-cell AFM/FiM/FM comparison | `data/UO2_support/relaxed.csv`, `outputs_fixed_cell.tar.gz`, three final CONTCAR files, site eigenvalues/moments and screening-matrix comparisons. |
 | Table 3 and Figure 7 selected AFM endpoint | `outputs_full_cell.tar.gz`, `CONTCAR_AFM_full_cell`, `runs.csv`, `sites.csv` and final matrices. The existing optimized CONTCAR has identical numeric lattice and positions. |
 | Stage and PAW provenance | Per-record inputs/outputs; `PAW_and_program_versions.json`; manifest paths and checksums. |
-| Shared display/recomputation | Root `uranium_oxides_data.ipynb`, root requirements and the three `analysis/uo2_*.py` scripts. |
+| Shared display/recomputation | Root `uranium_oxides_data.ipynb`, `analysis/requirements.txt` and the three `analysis/uo2_*.py` scripts. |
 
 All paths above are relative to the repository root. Start with the linked [support guide](../data/UO2_support/README.md), [classification guide](../data/UO2_classification/README.md), and [restart guide](../data/UO2_restarts/README.md).
 
@@ -36,4 +36,4 @@ The manuscript and SI files themselves have not been edited by this repository u
 
 Large wavefunction/charge checkpoints and licensed PAW potential contents are omitted. The deposit includes exact available production inputs, final matrices, original selected outputs, and source hashes/excerpts for the broader 283-calculation screening/prospective dataset. It does not claim to archive every intermediate VASP output or rerun the electronic calculations.
 
-The full ML package was verified against archived source/data checksums. Its confirmatory analysis and 12 tests, and the occupation generators' 10 tests, were rerun for this deposit. Historical exact proposal replay is documented inside the package; the full 1,000-permutation evaluation was not rerun here. Local execution checks are reported in `UO2_VALIDATION.json` at the root. The upload is separately checked by downloading the repository and comparing it with the tested copy.
+The full ML package was verified against archived source/data checksums. Its confirmatory analysis and 12 tests, and the occupation generators' 10 tests, were rerun for this deposit. Historical exact proposal replay is documented inside the package; the full 1,000-permutation evaluation was not rerun here. Local execution checks are reported in `data/validation/UO2_VALIDATION.json`. The upload is separately checked by downloading the repository and comparing it with the tested copy.
