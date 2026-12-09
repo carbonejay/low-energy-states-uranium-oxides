@@ -15,7 +15,3 @@ This repository contains the calculation inputs, initial and optimized structure
 **results:** Electronic-state classifications, relative energies, magnetic properties, and search and validation datasets.
 
 **methods:** Workflow documentation, occupation-matrix construction examples, and analysis codes.
-
-The repository is being assembled. Each oxide’s README describes the available files and identifies any records still to be added.
-
-Explore the tables in [uranium_oxides_data.ipynb](uranium_oxides_data.ipynb). See [setup and repository support](support/README.md) for notebook dependencies, validation records, and file checksums.
