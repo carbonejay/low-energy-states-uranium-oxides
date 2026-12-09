@@ -13,7 +13,7 @@ python -m pip install numpy pandas matplotlib scipy ipython jupyterlab
 jupyter lab uranium_oxides_data.ipynb
 ```
 
-[analysis/requirements.txt](../analysis/requirements.txt) is currently empty and does not install these dependencies or specify package versions. The commands above install the available versions; they do not reproduce a pinned historical environment. Requirements for the archived UO2 ML workflow are documented inside its package in `data/UO2_support/`.
+[analysis/requirements.txt](../analysis/requirements.txt) is currently empty and does not install these dependencies or specify package versions. The commands above install the available versions; they do not reproduce a pinned historical environment. Requirements for the archived UO₂ ML workflow are documented inside [ml_package.zip](../data/UO2_support/methods/ml_package.zip). Extract the package intact and use its README and requirements separately from the notebook environment.
 
 ## Execution record
 

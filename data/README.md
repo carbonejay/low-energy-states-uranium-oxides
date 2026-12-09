@@ -4,9 +4,9 @@ The [data notebook](../uranium_oxides_data.ipynb) reads these tables and support
 
 - [UO₂ classification](UO2_classification/README.md): final occupation matrices, symmetry transformations, and comparisons used to group the 213 initial calculations into 197 groups.
 - [UO₂ restarts](UO2_restarts/README.md): restart outputs, occupation matrices, and convergence checks.
-- [UO₂ supporting records](UO2_support/README.md): symmetry tests, energy reranking, structural relaxations, ML and occupation-generation packages, and calculation metadata. This guide also gives units, conventions, and the manuscript/SI mapping.
+- [UO₂ supporting records](UO2_support/README.md): result tables, original output archives, reusable method packages, and calculation metadata. The guide gives units and links to the interpretation and coverage notes.
 
-`UO2_high_accuracy_fixed_geometry.csv` contains the historical five-row AFM comparison. The records for all seven initial reranking candidates and the matched unconstrained AFM comparison are in `UO2_support/`.
+`UO2_high_accuracy_fixed_geometry.csv` contains the historical five-row AFM comparison. The [latest initial reranking results](UO2_support/tables/reranking_latest.csv) and [matched unconstrained AFM comparison](UO2_support/tables/matched_AFM_comparison.csv) are separate tables. Original outputs are in [UO2_support/outputs](UO2_support/outputs/); the [ML package](UO2_support/methods/ml_package.zip) and [occupation generators](UO2_support/methods/occupation_generators.zip) are in `UO2_support/methods/`.
 
 For the UO₂ initial search, `frozen_basins` and `basin_id` identify groups defined by energy and occupation-matrix comparisons; they do not establish local energetic stability. Convergence status is recorded separately from job completion.
 

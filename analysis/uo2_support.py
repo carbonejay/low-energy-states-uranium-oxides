@@ -75,7 +75,7 @@ def parse(out,osz,incar,kpoints):
 
 def recompute(root=None):
     root=Path(root) if root else Path(__file__).resolve().parents[1];folder=root/'data/UO2_support'
-    manifest=json.loads((folder/'run_manifest.json').read_text());rows=[];matrices=[];sites=[];arrays={};structs={};hashes=[]
+    manifest=json.loads((folder/'metadata/run_manifest.json').read_text());rows=[];matrices=[];sites=[];arrays={};structs={};hashes=[]
     archives={name:tarfile.open(folder/name) for name in {r['archive'] for r in manifest}}
     try:
         for r in manifest:
@@ -149,11 +149,17 @@ def recompute(root=None):
     return dict(runs=rows,sites=sites,occupation_matrices=matrices,symmetry=sym,relaxed=relaxed,
         reranking_latest=latest,matched_AFM_comparison=best,source_hashes=hashes)
 
+def table_path(directory,name):
+    """Locate a result table or the source-hash table in the support layout."""
+    return Path(directory)/('metadata' if name=='source_hashes' else 'tables')/(name+'.csv')
+
 def write_tables(result,directory):
+    """Write result CSVs under tables/ and source hashes under metadata/."""
     directory=Path(directory);directory.mkdir(parents=True,exist_ok=True)
     for name,rows in result.items():
         keys=list(dict.fromkeys(k for row in rows for k in row))
-        with (directory/(name+'.csv')).open('w',newline='') as f:
+        path=table_path(directory,name);path.parent.mkdir(parents=True,exist_ok=True)
+        with path.open('w',newline='') as f:
             w=csv.DictWriter(f,fieldnames=keys);w.writeheader();w.writerows(rows)
 
 if __name__=='__main__':
@@ -165,5 +171,5 @@ if __name__=='__main__':
         with tempfile.TemporaryDirectory() as tmp:
             write_tables(result,tmp)
             for name in result:
-                assert (Path(tmp)/(name+'.csv')).read_bytes()==(Path(__file__).resolve().parents[1]/'data/UO2_support'/(name+'.csv')).read_bytes(),name
+                assert table_path(tmp,name).read_bytes()==table_path(Path(__file__).resolve().parents[1]/'data/UO2_support',name).read_bytes(),name
     print(json.dumps({'records':len(result['runs']),'site_records':len(result['sites']),'status':'verified'}))

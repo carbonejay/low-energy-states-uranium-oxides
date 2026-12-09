@@ -2,7 +2,7 @@
   {
     "record_id": "fixed_cell/AFM",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/AFM",
-    "archive": "outputs_fixed_cell.tar.gz",
+    "archive": "outputs/outputs_fixed_cell.tar.gz",
     "sha256": {
       "INCAR": "618212ecfe2df3631085df1403e27e4e212110007b237a4d99ff6675c2d229f0",
       "OSZICAR": "8e1e33869268bdf2fc1a5eb96fb49ce7b3f8bd6d152f0c34c317981701d2a869",
@@ -18,7 +18,7 @@
   {
     "record_id": "fixed_cell/FM",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/FM",
-    "archive": "outputs_fixed_cell.tar.gz",
+    "archive": "outputs/outputs_fixed_cell.tar.gz",
     "sha256": {
       "INCAR": "98c4dcab8cf9b07c8a2488c466161de9d311c314c1cd82bc6988b703fb4ca640",
       "OSZICAR": "34ec830234aa4bb5976764622044fe7c503cb150682ccbcdbea87d119299706a",
@@ -34,7 +34,7 @@
   {
     "record_id": "fixed_cell/ferri",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_COMPARISON/ferri",
-    "archive": "outputs_fixed_cell.tar.gz",
+    "archive": "outputs/outputs_fixed_cell.tar.gz",
     "sha256": {
       "INCAR": "b1976c7480aa3c2e20fa224b7bd70c844cfdc342f4133116b4f71a2dca81e13d",
       "OSZICAR": "ac15ff29e538d7d7a8fb5698f971afd7cc06b0e558197d615b53a90cbba0b86d",
@@ -50,7 +50,7 @@
   {
     "record_id": "screening_NM",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/NM",
-    "archive": "outputs_screening_NM.tar.gz",
+    "archive": "outputs/outputs_screening_NM.tar.gz",
     "sha256": {
       "INCAR": "f5d54aca05ee02f99077b7980427c843c5c7b42cc3d0eefede267b92b792c814",
       "OSZICAR": "936d11dac216b8b5f2d60de3b4bdfa3683ff172b4b960b01f0153af0b40e656b",
@@ -66,7 +66,7 @@
   {
     "record_id": "reranking/AFM/nd_024",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_024",
-    "archive": "outputs_reranking_AFM.tar.gz",
+    "archive": "outputs/outputs_reranking_AFM.tar.gz",
     "sha256": {
       "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
       "OSZICAR": "2a0123e9d7653fe25f93a4059a64c4d391c1d4121e356ff805c10fe62639938b",
@@ -82,7 +82,7 @@
   {
     "record_id": "reranking/AFM/nd_039",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_039",
-    "archive": "outputs_reranking_AFM.tar.gz",
+    "archive": "outputs/outputs_reranking_AFM.tar.gz",
     "sha256": {
       "INCAR": "e5397d09b1e9f3bebd9452d0f657f3a8d77c175e30eb69271817ec7667c87d7b",
       "OSZICAR": "21011245d090252c51770801e390b192cf6fc34233935bbabe544538ad956028",
@@ -98,7 +98,7 @@
   {
     "record_id": "reranking/AFM/nd_029",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/AFM/nd_029",
-    "archive": "outputs_reranking_AFM.tar.gz",
+    "archive": "outputs/outputs_reranking_AFM.tar.gz",
     "sha256": {
       "INCAR": "d5395d0468b6c07d2755edc490b8679aabb6ccaaaa97b1b4043acb36a7d034e4",
       "OSZICAR": "1081fdb7609d3edf5a070e55dbc7b965a453dd5534abe9ffb28f7e2c68b29bbd",
@@ -114,7 +114,7 @@
   {
     "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_024",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_024",
-    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "archive": "outputs/outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
     "sha256": {
       "INCAR": "629f27ac07610a4109adc9a0c8230acfbd9cf16042a6003013ffff6fe2c4ba03",
       "OSZICAR": "c5a0d59a51958849a35edcf04f1e11c2ec000cd190f1886bfc6e62099f371f55",
@@ -130,7 +130,7 @@
   {
     "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_039",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_039",
-    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "archive": "outputs/outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
     "sha256": {
       "INCAR": "8659df90da3fedc0a6fb6657bb8a2aa419cb0af293db299cd4ed30508b8f0ba1",
       "OSZICAR": "29d489a2f3f6735e91d08fce6363e5657939d3d269ce4168c277681fbd6078f9",
@@ -146,7 +146,7 @@
   {
     "record_id": "reranking/FIG2B_RECOVERY_20261027/AFM/nd_029",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/AFM/nd_029",
-    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "archive": "outputs/outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
     "sha256": {
       "INCAR": "5b94b2702551adc4e925f18f379d4a1f5457a44cc27acd2016be33b53cfffb2c",
       "OSZICAR": "d7ac7fab3e8d22a86d28dd1d825b19e5f2f06467685819668e12d6930da55aa5",
@@ -162,7 +162,7 @@
   {
     "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_043",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/FERRI/ferri_043",
-    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "archive": "outputs/outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
     "sha256": {
       "INCAR": "2bc5d30650667067700bd3d7a68d33bcd5527c04c31d39acc93e56edfa0bb273",
       "OSZICAR": "50b4fc6c3223ea1d439d4792b58e3c2069efc706f5d14e55bb6068cf7f08f5a2",
@@ -178,7 +178,7 @@
   {
     "record_id": "reranking/FIG2B_RECOVERY_20261027/FERRI/ferri_048",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FIG2B_RECOVERY_20261027/FERRI/ferri_048",
-    "archive": "outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
+    "archive": "outputs/outputs_reranking_FIG2B_RECOVERY_20261027.tar.gz",
     "sha256": {
       "INCAR": "e0ed95f1ef48b59db4642b7bce988dc5a4d5bdf71bbaad7a0eaf517292b8da9b",
       "OSZICAR": "71b26f0164442c2b313129833bd06042204df5951a100ac19e3e0794fb196a42",
@@ -194,7 +194,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_012",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_012",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "16657cd8a9826a0f30621e21f7be765ac1ec2dde65d56ffdfe28c31047bba478",
       "OSZICAR": "a1307984ba6338123284c757df243f63410615f9e7a8c88a46f8f15bfa736871",
@@ -210,7 +210,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/nd_024",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/nd_024",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
       "OSZICAR": "22686ee4b1352c2c5bea5f04db6e38786e12ad7031e7600539c6c9c8cae6cb31",
@@ -226,7 +226,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_004",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_004",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "91e8d14083dfbf7cd04925dd4ff26f3f0ae3aa6d2e3202af18ce25f7d3ea44f7",
       "OSZICAR": "263358a01027b7aafa24d9660ace638687811a0635e05b29e456fdb4cc50a538",
@@ -242,7 +242,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/nd_029",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/nd_029",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "3457ce59246e80182164abad34e637f0d3017a0027d069ea9e4280cecad68219",
       "OSZICAR": "5024f04db47c7254fbf80dbf01f7b995f5ba91254c15b6de185518eae88bc9ee",
@@ -258,7 +258,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/r3_ai_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/r3_ai_afm_001",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
       "OSZICAR": "28777891b9d158f34d113e4b2739048181ab0c4fc7d89dee63d930c73140e7c8",
@@ -274,7 +274,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/r2_random_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/r2_random_afm_001",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "8e3c8caf60cf20c412fea67b318255d7e50edd5f041413ac0a0ef717c084d718",
       "OSZICAR": "8aadabcb22cdd05db5795a88800d65e6705bb67463960c8296a71c1b607cfd53",
@@ -290,7 +290,7 @@
   {
     "record_id": "reranking/NUPDOWN_FREE/round4_ai_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/NUPDOWN_FREE/round4_ai_afm_001",
-    "archive": "outputs_reranking_NUPDOWN_FREE.tar.gz",
+    "archive": "outputs/outputs_reranking_NUPDOWN_FREE.tar.gz",
     "sha256": {
       "INCAR": "306482721590ae0fd97455e1fa501caf579d6ec8361277a7876a89c389cc99d3",
       "OSZICAR": "e5d0181268fb3afb27e0ac9f3425c2713c8ec46376861aaf30f0e905a8ff6a08",
@@ -306,7 +306,7 @@
   {
     "record_id": "reranking/FM/fm_043",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FM/fm_043",
-    "archive": "outputs_reranking_FM.tar.gz",
+    "archive": "outputs/outputs_reranking_FM.tar.gz",
     "sha256": {
       "INCAR": "111b6e37a54e6121b373af34fa343efd3ed5bee99c6554c0e3cd4b977cf314f0",
       "OSZICAR": "c622efcab43506db112ce9f2e72139fdfda79228dc19dbb82aac9ccb18d994df",
@@ -322,7 +322,7 @@
   {
     "record_id": "reranking/FERRI/ferri_043",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_043",
-    "archive": "outputs_reranking_FERRI.tar.gz",
+    "archive": "outputs/outputs_reranking_FERRI.tar.gz",
     "sha256": {
       "INCAR": "38b4d24b07953e2e507ebb7c6cbd8e100e0ceb89376c569ba7e51903b60e992b",
       "OSZICAR": "c0e05512a57bd34f21994ecef8070d073272ea68ffab624987cc670c3843d367",
@@ -338,7 +338,7 @@
   {
     "record_id": "reranking/FERRI/ferri_039",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_039",
-    "archive": "outputs_reranking_FERRI.tar.gz",
+    "archive": "outputs/outputs_reranking_FERRI.tar.gz",
     "sha256": {
       "INCAR": "47df4090eafa481dc73c7630dc263804f032bcb7709d7bd8334e01187a9de19a",
       "OSZICAR": "13adde16e3e4eefaddb375c7e53a4559cf4d593da1d3fd7f66906fe208560e2f",
@@ -354,7 +354,7 @@
   {
     "record_id": "reranking/FERRI/ferri_048",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/FERRI/ferri_048",
-    "archive": "outputs_reranking_FERRI.tar.gz",
+    "archive": "outputs/outputs_reranking_FERRI.tar.gz",
     "sha256": {
       "INCAR": "98939b47b90fcfae7f9efeacaa8040d3cea8d1fcb0732791db00db8d09b9f60b",
       "OSZICAR": "8d462fe4688191b9af1902ece1f042a89846ad480ce5483c24a127bb3bf16b0b",
@@ -370,7 +370,7 @@
   {
     "record_id": "reranking/PROSPECTIVE/r3_ai_afm_004",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r3_ai_afm_004",
-    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "archive": "outputs/outputs_reranking_PROSPECTIVE.tar.gz",
     "sha256": {
       "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
       "OSZICAR": "0bc1aebeb6fac27b5661e12a8ca13fe4e32a1fe4d8972e995faa559fdcc945e4",
@@ -386,7 +386,7 @@
   {
     "record_id": "reranking/PROSPECTIVE/r3_ai_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r3_ai_afm_001",
-    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "archive": "outputs/outputs_reranking_PROSPECTIVE.tar.gz",
     "sha256": {
       "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
       "OSZICAR": "5aa88704795c8fc093792b9dd4afbbcd5bc09bd56167dbb48b6cf8dde0e3da11",
@@ -402,7 +402,7 @@
   {
     "record_id": "reranking/PROSPECTIVE/r2_random_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/PROSPECTIVE/r2_random_afm_001",
-    "archive": "outputs_reranking_PROSPECTIVE.tar.gz",
+    "archive": "outputs/outputs_reranking_PROSPECTIVE.tar.gz",
     "sha256": {
       "INCAR": "4a1f18ae1627205df1125c3afc8e0e568ace4b160826c8df5cc06e1f4bee6b14",
       "OSZICAR": "a7e5d699cd388b5b82b8f30c31065cb43123a151c9dabb7c5b364c888dc9f5eb",
@@ -418,7 +418,7 @@
   {
     "record_id": "reranking/ROUND4/ai_afm_012",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_012",
-    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "archive": "outputs/outputs_reranking_ROUND4.tar.gz",
     "sha256": {
       "INCAR": "aa386a3ac1a1aefea26c1f1d9f035b6a4c12d263f3f63f22ab526afc35deb8ba",
       "OSZICAR": "d347ca9b013a071ffaff7dd879911767ff826ebbf8426c78d780b26fd15784f9",
@@ -434,7 +434,7 @@
   {
     "record_id": "reranking/ROUND4/ai_afm_001",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_001",
-    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "archive": "outputs/outputs_reranking_ROUND4.tar.gz",
     "sha256": {
       "INCAR": "45e8c5bc1f9b2a9b202ef6caab700c34dfa9bffb8ca21ceefe5868ececb65977",
       "OSZICAR": "de44141b4450468b066cb5355b58b5614ea604488dfae504310556668db6f17a",
@@ -450,7 +450,7 @@
   {
     "record_id": "reranking/ROUND4/ai_afm_004",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/UO2_OMC/high_accuracy_rerank/ROUND4/ai_afm_004",
-    "archive": "outputs_reranking_ROUND4.tar.gz",
+    "archive": "outputs/outputs_reranking_ROUND4.tar.gz",
     "sha256": {
       "INCAR": "d2bf72887f01f1d8354d3ce71a7419ead20a1246663ba9fe11ab812ca83ddc99",
       "OSZICAR": "da749551a1268f58ccb894d62ebb6b35525a63aae13a56ca8d2f905669d5c9d9",
@@ -466,7 +466,7 @@
   {
     "record_id": "symmetry/isym0/NM_isym0",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/NM_isym0",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "d41bb100a2501ff8fc07434c9542541de1a578610b64e4dfb05b1b7f0da367c1",
       "OSZICAR": "502b9a5f9df21fc3c54866150468adb08b8f3eb05fa1340b8d47501bd998ef52",
@@ -482,7 +482,7 @@
   {
     "record_id": "symmetry/isym0/AFM_isym0",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/AFM_isym0",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "229f362731b3acc4e82fa54ff4019c5b5b79b53a3b8495cefbe38d77bd676e40",
       "OSZICAR": "fc329bdcb92f8db74de0f4ca968e82f7575fbd9aa1c4bbb0d2db0af5354152af",
@@ -498,7 +498,7 @@
   {
     "record_id": "symmetry/isym0/FiM_isym0",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/FiM_isym0",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "84192fadb2a827685f577e9b4dead29ee528526aa4a626624a9cb7118e5383ff",
       "OSZICAR": "0b98e3077815091cb5c64b4244792505aeaad7846b46edc1dbc22aea5e3e649d",
@@ -514,7 +514,7 @@
   {
     "record_id": "symmetry/isym0/FM_isym0",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym0/FM_isym0",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "808f035c874af131e8fefffdf5798bc4a41dd7905241882cbcbe15dab12a650b",
       "OSZICAR": "06c478b89a45cb5b269859ed8380225f19c10b0c2ed6869e77e8ef8aef72e70d",
@@ -530,7 +530,7 @@
   {
     "record_id": "symmetry/isym1/FiM_isym1",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/FiM_isym1",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "839e28946d3f5f923b85e71062082ec7c66ed0f0e20525a9a072b08087c9349b",
       "OSZICAR": "03b6bcafd289f4310c3c88a20e28be128b9dc3b1cefdfc68ef0de201c7f610eb",
@@ -546,7 +546,7 @@
   {
     "record_id": "symmetry/isym1/NM_isym1",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/NM_isym1",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "fbfd1a0b2174f90031e75a0d49385ffa9e02865830fc3632bb377f444537abc0",
       "OSZICAR": "301c8370758dbb6444a7d8e6ef3d1f2445c9e4c9249dbfbb4165035d90129ab4",
@@ -562,7 +562,7 @@
   {
     "record_id": "symmetry/isym1/AFM_isym1",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/AFM_isym1",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "e6e3ef10a0207a2ad338498e8cd52b01bdd28856ee88d72e1d9f4a33fd9f07b0",
       "OSZICAR": "7d58fa5df5af3ea30f17e8f4fd193a2821f36f64eacfe7159830e5eb1fa2d7d4",
@@ -578,7 +578,7 @@
   {
     "record_id": "symmetry/isym1/FM_isym1",
     "source_directory": "/work/eml/forJC/projects/magnetic_ordering/uo2/isym0_vs_isym1/isym1/FM_isym1",
-    "archive": "outputs_symmetry.tar.gz",
+    "archive": "outputs/outputs_symmetry.tar.gz",
     "sha256": {
       "INCAR": "e7297bc0d35e9da95cebb0199d9240a2bf088c324751dcaf4c87475b244c939a",
       "OSZICAR": "c0665f3665abea0cc90c00cabeaf20bb268e1745a22685bee19a0a92cb8a824f",
@@ -594,7 +594,7 @@
   {
     "record_id": "full_cell/AFM_relaxation",
     "source_directory": "/work/eml/forJC/projects/AI_mag/uo2/opt_V6/confirm",
-    "archive": "outputs_full_cell.tar.gz",
+    "archive": "outputs/outputs_full_cell.tar.gz",
     "sha256": {
       "INCAR": "d96350bd7fb03346f549967e68f6226ae1483cd7d53560e8f9ba1736cb565fc0",
       "OSZICAR": "7a5a67486509f09514f6a24c57df0f41d6a47556d10db8cab6881541d2aed103",
@@ -608,7 +608,7 @@
   {
     "record_id": "full_cell/AFM_static",
     "source_directory": "/scratch/jcarbone/cross_oxide_recovery_20261024/uo2",
-    "archive": "outputs_full_cell.tar.gz",
+    "archive": "outputs/outputs_full_cell.tar.gz",
     "sha256": {
       "INCAR": "dffd79f27591c7eba7218a82b8e993e876fe58a0026d8c2c91b4daf387a5fb1b",
       "OSZICAR": "846dc6c8921cbec4ad512e8fd3d567d4fec29d984e5b6ca3dd5f350e86dc5bae",

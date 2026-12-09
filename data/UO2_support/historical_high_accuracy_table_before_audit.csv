@@ -1,6 +1,0 @@
-state_id,magnetic_configuration,released_energy_eV_cell,delta_E_from_high_accuracy_min_meV_cell,delta_E_from_high_accuracy_min_meV_fu,calculation_stage,nupdown_constraint
-UO2_AFM_ML_R4_012,AFM,-116.7649281,0,0,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R4_004,AFM,-116.7648089,0.1191300000016326,0.0297825,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R4_001,AFM,-116.7647275,0.2005799999977853,0.050145,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ML_R3_001,AFM,-116.7646071,0.3209399999946072,0.080235,high_accuracy_fixed_geometry,FALSE
-UO2_AFM_ND_024,AFM,-116.764166,0.7620699999932867,0.1905174999983216,high_accuracy_fixed_geometry,FALSE
