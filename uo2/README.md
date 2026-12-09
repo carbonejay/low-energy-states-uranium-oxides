@@ -1,6 +1,6 @@
 # UO₂
 
-The UO₂ data deposit includes the initial occupation search, state classification, symmetry comparisons, restart checks, higher-accuracy history, ML sampling, and relaxed structures. The [coverage map](COMPLETENESS.md) links these records to the manuscript and SI and lists the scientific qualifications that remain.
+The UO₂ data deposit includes the initial occupation search, state classification, symmetry comparisons, restart checks, higher-accuracy history, ML sampling, and relaxed structures. 
 
 Open the root [uranium_oxides_data.ipynb](../uranium_oxides_data.ipynb) after downloading the entire repository. Numerical tables for every oxide share `data/`; the UO₂ notebook also recomputes results from deposited matrices and selected original outputs.
 
