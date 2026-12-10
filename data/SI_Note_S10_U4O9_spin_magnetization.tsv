@@ -1,0 +1,5 @@
+Configuration	N_5f1_positive	N_5f1_negative	N_5f2_positive	N_5f2_negative	5f1_positive_sum_muB	5f1_negative_sum_muB	5f2_positive_sum_muB	5f2_negative_sum_muB	U_projected_sum_muB	cell_muB	residual_muB
+AFM-like	30	30	34	34	32.014	-32.038	68.576	-68.565	-0.013	0.0000000	0.0130000
+FM	60	0	68	0	65.155	0.000	137.203	0.000	202.358	196.0000007	-6.3579993
+FiM	60	0	0	68	63.043	0.000	0.000	-137.199	-74.156	-76.0000002	-1.8440002
+C4 reversal	30	30	34	34	32.014	-31.980	68.543	-68.546	0.031	-0.0000000	-0.0310000
