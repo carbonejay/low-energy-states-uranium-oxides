@@ -1,17 +1,18 @@
 # Low-energy electronic and magnetic states in uranium oxides
 
-DFT+_U_ calculations of uranium oxides can converge to different electronic states depending on the initial orbital occupations and magnetic configuration. This study combines systematic occupation-matrix searches with machine-learning-guided sampling to explore low-energy solutions. Structural relaxation and analyses of orbital occupations, local magnetic moments, charge densities, and electronic spectra characterize the resulting states and their uranium-site differentiation.
+Calculation inputs, structures, search results, and analysis code for *Systematic search of 5f occupations and magnetic configurations in uranium oxides using DFT+U calculations*, by Jacopo Carbone, Michel Sassi, Rizlan Bernier-Latmani, and Kevin M. Rosso.
 
-**arxiv preprint:** coming_soon :)
+The study samples initial uranium 5f occupations and collinear magnetic configurations to find competing low-energy DFT+U solutions. The UO₂ search also includes a prospective test of machine-learning-guided occupation sampling.
 
-This repository contains the calculation inputs, initial and optimized structures, search results, and analysis codes supporting the study. Numerical tables are collected in the shared [data directory](data/README.md), while calculation inputs and structures remain organized by oxide.
+## Explore the results
 
-**inputs:** Input files for occupation-matrix searches, symmetry tests, structural relaxations, and static electronic-structure calculations.
+Open [uranium_oxides_data.ipynb](uranium_oxides_data.ipynb) to view the saved tables and figures. To run the notebook, download the full repository and follow the [setup instructions](support/README.md#running-the-notebook).
 
-**structures:** Initial and optimized atomic structures.
+- [data/](data/README.md): shared numerical tables, including the supplementary data for Notes S10 and S13.
+- [analysis/](analysis/): scripts for the UO₂ classification, restart comparisons, and supporting records.
 
-**seeds:** Diagonal occupation-matrix seeds and non-diagonal projector definitions.
+## Calculation files
 
-**results:** Electronic-state classifications, relative energies, magnetic properties, and search and validation datasets.
+Inputs and structures are organized by oxide: [UO₂](uo2/README.md), [γ-UO₃](uo3/), [α-U₃O₈](u3o8/), [δ-U₂O₅](u2o5/), [β-U₃O₇](u3o7/), and the [β-U₄O₉-derived model](u4o9/).
 
-**methods:** Workflow documentation, occupation-matrix construction examples, and analysis codes.
+The UO₂ folder also links to the occupation-matrix guides, generators, and machine-learning package. The accompanying documentation identifies input examples, original calculation records, and gaps in output coverage. The β-U₄O₉-derived model has composition U₁₂₈O₂₈₆.

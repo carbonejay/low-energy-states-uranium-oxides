@@ -34,4 +34,4 @@ The script verifies hashes, re-parses the archives, and compares regenerated tab
 
 Energies are eV per four-formula-unit U₄O₈ cell; multiply energy differences by 250 for meV/f.u. Free energy, energy without entropy, and zero-smearing energy are distinct quantities.
 
-Six of seven latest initial reranking endpoints converged. ML labels retain `NUPDOWN=0`; occupation release does not remove that constraint. Small reranking differences are not established as numerically robust. The eight ISYM=0/1 fixed-cell optimizations reported in SI Note S1 are not deposited here; adding their outputs is a separate task. See the [notes](metadata/NOTES.md) for input/output-setting discrepancies and other qualifications.
+Six of seven latest initial reranking endpoints converged. ML labels retain `NUPDOWN=0`; occupation release does not remove that constraint. Small reranking differences are not established as numerically robust. Outputs for the eight ISYM=0/1 fixed-cell optimizations reported in SI Note S1 are not included. See the [notes](metadata/NOTES.md) for input/output-setting discrepancies and other qualifications.

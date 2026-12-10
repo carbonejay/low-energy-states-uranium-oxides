@@ -9,15 +9,15 @@ Open [uranium_oxides_data.ipynb](../uranium_oxides_data.ipynb) and run its cells
 The notebook uses NumPy, pandas, Matplotlib, SciPy, and IPython. To install these packages and JupyterLab in your Python environment:
 
 ```sh
-python -m pip install numpy pandas matplotlib scipy ipython jupyterlab
+python -m pip install -r analysis/requirements.txt
 jupyter lab uranium_oxides_data.ipynb
 ```
 
-[analysis/requirements.txt](../analysis/requirements.txt) is currently empty and does not install these dependencies or specify package versions. The commands above install the available versions; they do not reproduce a pinned historical environment. Requirements for the archived UO₂ ML workflow are documented inside [ml_package.zip](../data/UO2_support/methods/ml_package.zip). Extract the package intact and use its README and requirements separately from the notebook environment.
+[analysis/requirements.txt](../analysis/requirements.txt) lists the notebook dependencies without version pins. It does not reproduce the historical calculation environment. Requirements for the archived UO₂ ML workflow are documented inside [ml_package.zip](../data/UO2_support/methods/ml_package.zip). Extract the package intact and use its README and requirements separately from the notebook environment.
 
 ## Execution record
 
-[UO2_VALIDATION.json](UO2_VALIDATION.json) records the earlier UO2 execution checks. Scientific results and their qualifications are documented with the [UO2 supporting records](../data/UO2_support/README.md).
+[UO2_VALIDATION.json](UO2_VALIDATION.json) records the earlier UO₂ notebook and analysis execution checks. Scientific results and their qualifications are documented with the [UO2 supporting records](../data/UO2_support/README.md).
 
 ## Optional local ignore rules
 
